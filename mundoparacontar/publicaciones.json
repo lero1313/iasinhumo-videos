@@ -455,6 +455,62 @@
      ]
     }
    }
+  },
+  {
+   "id": "17_gran_colombia",
+   "fecha": "2026-12-01",
+   "hora": "17:00",
+   "zona": "Europe/Madrid",
+   "estado_inicial": "pendiente_revision_humana",
+   "archivos": {
+    "con_musica": "videos/17_gran_colombia.mp4",
+    "portada": "portadas/17_gran_colombia_portada.png"
+   },
+   "version": "6fbe9d2c11be12fa",
+   "comentario_fijado": "¿Te imaginas este país unido hoy?",
+   "plataformas": {
+    "youtube": {
+     "titulo": "Cuando Colombia, Venezuela y Ecuador eran un solo país 🇨🇴🇻🇪🇪🇨🤯",
+     "texto": "La República de Colombia, hoy llamada Gran Colombia, se proclamó en Angostura en 1819 y se organizó en Cúcuta en 1821, con capital en Bogotá. En 1830 Venezuela y Ecuador se separaron, y el núcleo central pasó a llamarse República de la Nueva Granada.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Gran_Colombia\n- Britannica: https://www.britannica.com/place/Gran-Colombia\n- Encyclopedia.com: https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/gran-colombia\n- Wikipedia: https://en.wikipedia.org/wiki/Dissolution_of_Gran_Colombia\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #grancolombia #colombia #venezuela #ecuador\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+     "tags": [
+      "geografía",
+      "historia",
+      "mapas",
+      "Gran Colombia",
+      "Colombia",
+      "Venezuela",
+      "Ecuador"
+     ]
+    }
+   }
+  },
+  {
+   "id": "18_diomedes",
+   "fecha": "2026-12-02",
+   "hora": "17:00",
+   "zona": "Europe/Madrid",
+   "estado_inicial": "pendiente_revision_humana",
+   "archivos": {
+    "con_musica": "videos/18_diomedes.mp4",
+    "portada": "portadas/18_diomedes_portada.png"
+   },
+   "version": "8576dc11409b4ba0",
+   "comentario_fijado": "¿Te gustaría ver el mañana desde tu ventana?",
+   "plataformas": {
+    "youtube": {
+     "titulo": "Dos islas a 4 km y casi un día de diferencia 🇷🇺🇺🇸🤯",
+     "texto": "La Gran Diómedes (Rusia) y la Pequeña Diómedes (EE. UU.) están a unos 3,8 km, separadas por la frontera y la línea internacional de cambio de fecha: la Grande va 21 horas por delante (20 en verano). La frontera se trazó entre ellas con la compra de Alaska en 1867.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Diomede_Islands\n- Wikipedia: https://en.wikipedia.org/wiki/Big_Diomede_Island\n- NASA Earth Observatory: https://science.nasa.gov/earth/earth-observatory/yesterday-and-tomorrow-islands-91638/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #mapas #rusia #alaska #estrechodebering #curiosidades\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+     "tags": [
+      "geografía",
+      "mapas",
+      "Rusia",
+      "Estados Unidos",
+      "Diómedes",
+      "cambio de fecha",
+      "curiosidades"
+     ]
+    }
+   }
   }
  ]
 }
