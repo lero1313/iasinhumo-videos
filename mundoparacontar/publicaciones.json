@@ -511,6 +511,34 @@
      ]
     }
    }
+  },
+  {
+   "id": "19_ceuta_portuguesa",
+   "fecha": "2026-12-03",
+   "hora": "17:00",
+   "zona": "Europe/Madrid",
+   "estado_inicial": "pendiente_revision_humana",
+   "archivos": {
+    "con_musica": "videos/19_ceuta_portuguesa.mp4",
+    "portada": "portadas/19_ceuta_portuguesa_portada.png"
+   },
+   "version": "b5ea705ab0c4d177",
+   "comentario_fijado": "¿Sabías que Ceuta había sido portuguesa?",
+   "plataformas": {
+    "youtube": {
+     "titulo": "La ciudad española que fue portuguesa más de 200 años 🇪🇸🇵🇹🤯",
+     "texto": "Portugal conquistó Ceuta en 1415. Tras la unión de coronas de 1580 y la rebelión portuguesa de 1640, Ceuta no reconoció a Juan IV; su paso a Castilla se oficializó en 1656 y Portugal lo aceptó en el Tratado de Lisboa de 1668. Hoy es una ciudad autónoma española, que Marruecos reclama.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Conquest_of_Ceuta\n- Diário de Notícias: https://www.dn.pt/internacional/ceuta-foi-a-nica-cidade-do-imprio-portugus-que-no-reconheceu-joo-iv-como-rei-em-1640\n- El Faro de Ceuta: https://elfarodeceuta.es/ceuta-renuncio-portugal-hacerse-espanola/amp/\n- El Debate: https://www.eldebate.com/historia/20260802/ceuta-melilla-no-son-colonias-asi-pasaron-espanolas-siglos-antes-existiera-marruecos_445972.html\n- Canal 26: https://www.canal26.com/historia/2026/07/31/ceuta-la-ciudad-espanola-en-africa-que-marruecos-reclama-y-que-nacio-entre-conquistas-tratados-y-fronteras-calientes/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #ceuta #españa #portugal\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+     "tags": [
+      "geografía",
+      "historia",
+      "mapas",
+      "Ceuta",
+      "España",
+      "Portugal",
+      "curiosidades"
+     ]
+    }
+   }
   }
  ]
 }
