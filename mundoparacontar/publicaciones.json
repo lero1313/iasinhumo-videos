@@ -428,6 +428,33 @@
      ]
     }
    }
+  },
+  {
+   "id": "16_andorra",
+   "fecha": "2026-11-30",
+   "hora": "17:00",
+   "zona": "Europe/Madrid",
+   "estado_inicial": "pendiente_revision_humana",
+   "archivos": {
+    "con_musica": "videos/16_andorra.mp4",
+    "portada": "portadas/16_andorra_portada.png"
+   },
+   "version": "efa3a5c4492c373e",
+   "comentario_fijado": "¿Sabías que el presidente de Francia también es príncipe de Andorra?",
+   "plataformas": {
+    "youtube": {
+     "titulo": "El país con dos jefes de Estado y ninguno es de allí 🇦🇩🤯",
+     "texto": "Andorra tiene dos copríncipes desde el pareatge de 1278: el obispo de Urgell y, desde 1607, el jefe de Estado francés (hoy, el presidente de Francia). Hasta 1993 pagaba un tributo en años alternos, y la Constitución de ese año la convirtió en un coprincipado parlamentario.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Co-princes_of_Andorra\n- Wikipedia: https://en.wikipedia.org/wiki/Andorra\n- Wikipedia: https://en.wikipedia.org/wiki/History_of_Andorra\n- Consell General d'Andorra: https://www.consellgeneral.ad/fitxers/documents/consell-en-la-historia/5-els-senyors-dandorra\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #andorra #pirineos #curiosidades\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+     "tags": [
+      "geografía",
+      "historia",
+      "mapas",
+      "Andorra",
+      "copríncipes",
+      "curiosidades"
+     ]
+    }
+   }
   }
  ]
 }
