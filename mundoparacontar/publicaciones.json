@@ -567,6 +567,62 @@
      ]
     }
    }
+  },
+  {
+   "id": "21_bir_tawil",
+   "fecha": "2026-12-05",
+   "hora": "17:00",
+   "zona": "Europe/Madrid",
+   "estado_inicial": "pendiente_revision_humana",
+   "archivos": {
+    "con_musica": "videos/21_bir_tawil.mp4",
+    "portada": "portadas/21_bir_tawil_portada.png"
+   },
+   "version": "9c61f8dd6516ed03",
+   "comentario_fijado": "¿Te quedarías con Bir Tawil?",
+   "plataformas": {
+    "youtube": {
+     "titulo": "La tierra que ningún país quiere 🇪🇬🇸🇩🤯 Egipto vs Sudán",
+     "texto": "Bir Tawil (2.060 km²) queda entre la frontera de 1899 (paralelo 22) y la línea administrativa británica de 1902. Egipto defiende la primera y Sudán la segunda: los dos reclaman el triángulo de Halaib, unas diez veces más grande y hoy administrado por Egipto, y ninguno reclama Bir Tawil.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Bir_Tawil\n- Wikipedia: https://en.wikipedia.org/wiki/Halaib_Triangle\n- Wikipedia: https://en.wikipedia.org/wiki/Egypt%E2%80%93Sudan_border\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #mapas #birtawil #egipto #sudan #fronteras\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+     "tags": [
+      "geografía",
+      "mapas",
+      "Bir Tawil",
+      "Egipto",
+      "Sudán",
+      "fronteras",
+      "curiosidades"
+     ]
+    }
+   }
+  },
+  {
+   "id": "22_rincon_ademuz",
+   "fecha": "2026-12-06",
+   "hora": "17:00",
+   "zona": "Europe/Madrid",
+   "estado_inicial": "pendiente_revision_humana",
+   "archivos": {
+    "con_musica": "videos/22_rincon_ademuz.mp4",
+    "portada": "portadas/22_rincon_ademuz_portada.png"
+   },
+   "version": "05724e7ea649740f",
+   "comentario_fijado": "¿Conocías este rincón valenciano?",
+   "plataformas": {
+    "youtube": {
+     "titulo": "El trozo de Valencia que no toca Valencia 🇪🇸🤯",
+     "texto": "El Rincón de Ademuz es un enclave de la provincia de Valencia entre Cuenca y Teruel, con siete municipios y el río Turia. Conquistado en 1210, quedó en el Reino de Valencia, aislado cuando Arcos de las Salinas pasó a Aragón, y la división de 1833 lo mantuvo en Valencia. Allí está el Calderón, techo de la Comunidad Valenciana.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Rinc%C3%B3n_de_Ademuz\n- EcuRed: https://www.ecured.cu/Rinc%C3%B3n_de_Ademuz\n- El Debate: https://www.eldebate.com/espana/comunidad-valenciana/valencia/20231103/hay-comarca-valenciana-dentro-cuenca-teruel_150622.html\n- Diputación de Valencia: https://turisme.dival.es/wp-content/uploads/2021/12/Ademuz_Connecta.pdf\n- Escapada Rural: https://www.escapadarural.com/blog/enclaves-de-espana-territorios-que-no-estan-donde-toca/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #valencia #ademuz #enclaves\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+     "tags": [
+      "geografía",
+      "historia",
+      "mapas",
+      "Rincón de Ademuz",
+      "Valencia",
+      "enclaves",
+      "curiosidades"
+     ]
+    }
+   }
   }
  ]
 }
