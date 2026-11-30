@@ -539,6 +539,34 @@
      ]
     }
    }
+  },
+  {
+   "id": "20_acre",
+   "fecha": "2026-12-04",
+   "hora": "17:00",
+   "zona": "Europe/Madrid",
+   "estado_inicial": "pendiente_revision_humana",
+   "archivos": {
+    "con_musica": "videos/20_acre.mp4",
+    "portada": "portadas/20_acre_portada.png"
+   },
+   "version": "929e4127dd8b9ca3",
+   "comentario_fijado": "¿Sabías que Acre había sido boliviano?",
+   "plataformas": {
+    "youtube": {
+     "titulo": "El estado de Brasil que fue boliviano 🇧🇷🇧🇴🤯 Brasil vs Bolivia",
+     "texto": "Acre era boliviano hasta la Guerra del Acre (1899-1903), en plena fiebre del caucho. Con el Tratado de Petrópolis, el 17 de noviembre de 1903, Bolivia lo cedió a Brasil a cambio de tierras en Mato Grosso, 2 millones de libras y el ferrocarril Madeira-Mamoré, terminado en 1912.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Acre_War\n- Wikipedia: https://en.wikipedia.org/wiki/Treaty_of_Petr%C3%B3polis\n- Infopédia: https://www.infopedia.pt/$tratado-de-petropolis?intlink=true\n- ONU: https://treaties.un.org/doc/Publication/UNTS/Volume%20888/volume-888-II-698-Other.pdf\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #brasil #bolivia #acre\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+     "tags": [
+      "geografía",
+      "historia",
+      "mapas",
+      "Acre",
+      "Brasil",
+      "Bolivia",
+      "curiosidades"
+     ]
+    }
+   }
   }
  ]
 }
