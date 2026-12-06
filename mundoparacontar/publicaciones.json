@@ -735,6 +735,34 @@
      ]
     }
    }
+  },
+  {
+   "id": "23_mexico_mitad",
+   "fecha": "2026-12-07",
+   "hora": "16:00",
+   "zona": "Europe/Madrid",
+   "estado_inicial": "pendiente_revision_humana",
+   "archivos": {
+    "con_musica": "videos/23_mexico_mitad.mp4",
+    "portada": "portadas/23_mexico_mitad_portada.png"
+   },
+   "version": "7c0754d77653e255",
+   "comentario_fijado": "¿Qué te sorprende más: California o Utah?",
+   "plataformas": {
+    "youtube": {
+     "titulo": "Por qué México perdió la mitad de su territorio 🇲🇽🇺🇸🤯",
+     "texto": "En 1848, el Tratado de Guadalupe Hidalgo puso fin a la guerra entre México y Estados Unidos. Según el Archivo Nacional de EE. UU., México cedió el 55 % de su territorio: hoy son California, Nevada, Utah, Nuevo México, casi toda Arizona y gran parte de Colorado. A cambio recibió 15 millones de dólares.\n\nFuentes:\n- Archivo Nacional de EE. UU. (National Archives), Treaty of Guadalupe Hidalgo: https://www.archives.gov/milestone-documents/treaty-of-guadalupe-hidalgo\n- Office of the Historian (Departamento de Estado de EE. UU.), Texas Annexation: https://history.state.gov/milestones/1830-1860/texas-annexation\n- National Park Service, texto del Tratado de Guadalupe Hidalgo (art. XII): https://www.nps.gov/cham/learn/historyculture/guadalupehidalgo.htm\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #méxico #estadosunidos #curiosidades\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+     "tags": [
+      "geografía",
+      "historia",
+      "mapas",
+      "México",
+      "Estados Unidos",
+      "Guadalupe Hidalgo",
+      "curiosidades"
+     ]
+    }
+   }
   }
  ]
 }
