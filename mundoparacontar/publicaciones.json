@@ -707,6 +707,34 @@
      ]
     }
    }
+  },
+  {
+   "id": "26_madrid_capital",
+   "fecha": "2026-12-10",
+   "hora": "16:00",
+   "zona": "Europe/Madrid",
+   "estado_inicial": "pendiente_revision_humana",
+   "archivos": {
+    "con_musica": "videos/26_madrid_capital.mp4",
+    "portada": "portadas/26_madrid_capital_portada.png"
+   },
+   "version": "bc28ca925eec914f",
+   "comentario_fijado": "¿Mejor capital: Madrid o Valladolid?",
+   "plataformas": {
+    "youtube": {
+     "titulo": "Por qué Madrid es la capital de España 🇪🇸🤯",
+     "texto": "En 1561 Felipe II trasladó la corte de Toledo a Madrid, una villa de entre 15.000 y 20.000 habitantes. Se habla de su posición central, del agua de la sierra y de alejarse del poder de Toledo, pero no hubo decreto. Entre 1601 y 1606 la corte estuvo en Valladolid, con Felipe III.\n\nFuentes:\n- IFEMA, ¿Por qué Madrid es la capital de España?: https://www.ifema.es/visita-madrid/historia/por-que-madrid-capital-espana\n- Ayuntamiento de Madrid, guía «Madrid de los Austrias»: https://sede.madrid.es/UnidadesDescentralizadas/EducacionyJuventud/ActividadesEducativasComplementarias/MadridUnLibroAbierto/BibliotecaDigital/ficheros/H14MadridDeLosAustrias.pdf\n- Ayuntamiento de Madrid, Ley de Capitalidad: https://agenciatributaria.madrid.es/UnidadWeb/UGNormativas/NormativaNoMunicipal/LEY_DE_CAPITALIDAD.pdf\n- Universidad de Valladolid (IUU), Valladolid, Royal Sites: https://iuu.uva.es/publications/dossier-ciudades/valladolid-royal-sites/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #madrid #españa #curiosidades\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+     "tags": [
+      "geografía",
+      "historia",
+      "mapas",
+      "Madrid",
+      "Felipe II",
+      "Valladolid",
+      "capital de España"
+     ]
+    }
+   }
   }
  ]
 }
