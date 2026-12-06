@@ -623,6 +623,90 @@
      ]
     }
    }
+  },
+  {
+   "id": "24_gibraltar",
+   "fecha": "2026-12-08",
+   "hora": "16:00",
+   "zona": "Europe/Madrid",
+   "estado_inicial": "pendiente_revision_humana",
+   "archivos": {
+    "con_musica": "videos/24_gibraltar.mp4",
+    "portada": "portadas/24_gibraltar_portada.png"
+   },
+   "version": "fca24c6b8543f14b",
+   "comentario_fijado": "¿Has estado en Gibraltar: sí o no?",
+   "plataformas": {
+    "youtube": {
+     "titulo": "Por qué Gibraltar es británico 🇪🇸🇬🇧🤯 España vs Reino Unido",
+     "texto": "Una flota angloholandesa tomó Gibraltar en 1704, en la Guerra de Sucesión, y el Tratado de Utrecht (1713) cedió a Gran Bretaña la ciudad, el castillo y el puerto. España reclama la soberanía y sostiene que el istmo, donde está el aeropuerto, nunca se cedió; Reino Unido dice que nada cambiará sin el consentimiento de los gibraltareños, que en 1967 y 2002 rechazaron casi por unanimidad la soberanía española o compartida.\n\nFuentes:\n- Ministerio de Asuntos Exteriores de España, Gibraltar: https://exteriores.gob.es/es/PoliticaExterior/Paginas/Gibraltar.aspx\n- Gobierno de Reino Unido, declaración ministerial conjunta sobre Gibraltar (2021): https://www.gov.uk/government/news/joint-ministerial-statement-on-a-treaty-between-the-uk-and-eu-in-respect-of-gibraltar\n- Gobierno de Gibraltar, Political development: https://www.gibraltar.gov.gi/new/political-development\n- Wikipedia, Capture of Gibraltar (1704): https://en.wikipedia.org/wiki/Capture_of_Gibraltar\n- Wikipedia, 2002 Gibraltar sovereignty referendum: https://en.wikipedia.org/wiki/2002_Gibraltar_sovereignty_referendum\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #gibraltar #españa #reinounido\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+     "tags": [
+      "geografía",
+      "historia",
+      "mapas",
+      "Gibraltar",
+      "España",
+      "Reino Unido",
+      "Tratado de Utrecht"
+     ]
+    }
+   }
+  },
+  {
+   "id": "25_beagle",
+   "fecha": "2026-12-09",
+   "hora": "16:00",
+   "zona": "Europe/Madrid",
+   "estado_inicial": "pendiente_revision_humana",
+   "archivos": {
+    "con_musica": "videos/25_beagle.mp4",
+    "portada": "portadas/25_beagle_portada.png"
+   },
+   "version": "03ba0695e9cc39ab",
+   "comentario_fijado": "¿Conocías el conflicto del Beagle: sí o no?",
+   "plataformas": {
+    "youtube": {
+     "titulo": "Por qué Argentina y Chile casi van a la guerra 🇦🇷🇨🇱🤯 Islas del Beagle",
+     "texto": "En 1977 un arbitraje dio a Chile las islas Picton, Lennox y Nueva, y Argentina lo declaró nulo. El 22 de diciembre de 1978 la flota argentina dio la vuelta y Juan Pablo II anunció un mediador. En 1984 llegó el Tratado de Paz y Amistad, firmado en el Vaticano, tras una consulta en la que casi el 83 % de los votantes argentinos dijo sí.\n\nFuentes:\n- Wikipedia, 1977 Beagle Channel arbitration: https://en.wikipedia.org/wiki/1977_Beagle_Channel_arbitration\n- Memoria Chilena, Conflicto del Beagle: https://www.memoriachilena.gob.cl/602/w3-article-92401.html\n- Vatican.va, carta de Benedicto XVI por los 25 años del tratado (2008): https://www.vatican.va/content/benedict-xvi/en/letters/2008/documents/hf_ben-xvi_let_20081129_argentina.html\n- ONU, Tratado de Paz y Amistad entre Argentina y Chile (UNTS vol. 1399): https://treaties.un.org/doc/Publication/UNTS/Volume%201399/volume-1399-I-23392-Other.pdf\n- BioBioChile, A 40 años del conflicto del Beagle (2018): https://www.biobiochile.cl/noticias/nacional/chile/2018/12/21/a-40-anos-del-conflicto-del-beagle-el-dia-que-chile-estuvo-a-minutos-de-una-guerra-con-argentina.shtml\n- Wikipedia, 1984 Argentine Beagle conflict dispute resolution referendum: https://en.wikipedia.org/wiki/1984_Argentine_Beagle_conflict_dispute_resolution_referendum\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #argentina #chile #beagle\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+     "tags": [
+      "geografía",
+      "historia",
+      "mapas",
+      "Argentina",
+      "Chile",
+      "canal Beagle",
+      "Juan Pablo II"
+     ]
+    }
+   }
+  },
+  {
+   "id": "27_tiwintza",
+   "fecha": "2026-12-11",
+   "hora": "16:00",
+   "zona": "Europe/Madrid",
+   "estado_inicial": "pendiente_revision_humana",
+   "archivos": {
+    "con_musica": "videos/27_tiwintza.mp4",
+    "portada": "portadas/27_tiwintza_portada.png"
+   },
+   "version": "c01c35b5c6c10251",
+   "comentario_fijado": "¿Habías oído hablar de Tiwintza: sí o no?",
+   "plataformas": {
+    "youtube": {
+     "titulo": "Por qué Ecuador tiene un trozo dentro de Perú 🇪🇨🇵🇪🤯 Tiwintza",
+     "texto": "Perú y Ecuador fueron a la guerra en 1941; el Protocolo de Río (1942) trazó la frontera, pero quedaron 78 km sin marcar en la cordillera del Cóndor. Tras la guerra del Cenepa (1995), el Acta de Brasilia (1998) cerró la disputa: Ecuador aceptó la frontera y recibió en Tiwintza un kilómetro cuadrado en propiedad privada, sin soberanía.\n\nFuentes:\n- Congreso de la República del Perú, Relaciones Perú-Ecuador: https://www.congreso.gob.pe/Docs/DGP/DIDP/files/nir_7_relaciones_peru-ecuador.pdf\n- El Comercio (Ecuador), De Río de Janeiro a Brasilia, el camino a la paz: https://www.elcomercio.com/tendencias/rio-janeiro-brasilia-camino-paz\n- FUHEM, Ecuador-Perú: acuerdos para una paz definitiva: https://www.fuhem.es/papeles_articulo/ecuador-peru-acuerdos-para-una-paz-definitiva\n- Wikipedia, Rio Protocol: https://en.wikipedia.org/wiki/Rio_Protocol\n- Wikipedia, Cenepa War: https://en.wikipedia.org/wiki/Cenepa_War\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #perú #ecuador #fronteras\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+     "tags": [
+      "geografía",
+      "historia",
+      "mapas",
+      "Perú",
+      "Ecuador",
+      "Tiwintza",
+      "fronteras"
+     ]
+    }
+   }
   }
  ]
 }
