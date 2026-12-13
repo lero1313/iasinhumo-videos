@@ -763,6 +763,146 @@
      ]
     }
    }
+  },
+  {
+   "id": "28_chiapas_mexico",
+   "fecha": "2026-12-14",
+   "hora": "16:00",
+   "zona": "Europe/Madrid",
+   "estado_inicial": "pendiente_revision_humana",
+   "archivos": {
+    "con_musica": "videos/28_chiapas_mexico.mp4",
+    "portada": "portadas/28_chiapas_mexico_portada.png"
+   },
+   "version": "58a7a0305f99dd03",
+   "comentario_fijado": "¿Qué te sorprendió más: la votación o el Soconusco?",
+   "plataformas": {
+    "youtube": {
+     "titulo": "Por qué Chiapas es de México y no de Guatemala 🇲🇽🇬🇹🤯",
+     "texto": "Durante la Colonia, Chiapas dependía de Guatemala. En 1824 se votó contando habitantes: 96.829 por México y 60.400 por Centroamérica. El Soconusco se unió a Centroamérica, México lo ocupó en 1842 y en el tratado de límites de 1882 Guatemala renunció «para siempre» a Chiapas y al Soconusco.\n\nFuentes:\n- INEHRM (Gobierno de México), «Ni de aquí ni de allá»: anexión de Chiapas 1821-1824: https://inehrm.gob.mx/work/recursos/ExpedientesDigitales/DOCS_085/nideaqui_nidealla_anexion_separacion_de_chiapas_al_naciente_estado_mexicano_1821_1824.pdf\n- Revista de la Universidad de México (UNAM), La federación de Chiapas a México: https://mia.revistadelauniversidad.mx/downloads/fed5d603-b863-4774-ac73-a8d5f888cda6/rum-DIC.1980-art%c3%adculos-la-federacion-de-chiapas-a-mexico.pdf\n- Pueblos y Fronteras (UNAM), el Soconusco de 1824 a 1842: https://www.pueblosyfronteras.unam.mx/index.php/index.php/pyf/article/download/500/991\n- ONU, Tratado de límites México-Guatemala de 1882: https://un.org/depts/los/LEGISLATIONANDTREATIES/PDFFILES/TREATIES/MEX-GTM1882DB.PDF\n- Office of the Historian (EE. UU.), FRUS 1875, doc. 114: https://history.state.gov/historicaldocuments/frus1875v01/d114\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #méxico #guatemala #chiapas\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+     "tags": [
+      "geografía",
+      "historia",
+      "mapas",
+      "México",
+      "Guatemala",
+      "Chiapas",
+      "Soconusco"
+     ]
+    }
+   }
+  },
+  {
+   "id": "29_petilla_aragon",
+   "fecha": "2026-12-15",
+   "hora": "16:00",
+   "zona": "Europe/Madrid",
+   "estado_inicial": "pendiente_revision_humana",
+   "archivos": {
+    "con_musica": "videos/29_petilla_aragon.mp4",
+    "portada": "portadas/29_petilla_aragon_portada.png"
+   },
+   "version": "d6271decf4169242",
+   "comentario_fijado": "¿Petilla, mejor en Navarra o en Aragón?",
+   "plataformas": {
+    "youtube": {
+     "titulo": "Por qué un pueblo de Navarra está rodeado por Aragón 🇪🇸🤯 Petilla",
+     "texto": "Petilla de Aragón es un municipio de Navarra rodeado por la provincia de Zaragoza. En 1209 el rey Pedro II de Aragón pidió un préstamo a Sancho VII de Navarra y dejó varios castillos como garantía, entre ellos el de Petilla; como nunca devolvió el préstamo entero, Navarra se quedó con él. Allí nació Santiago Ramón y Cajal.\n\nFuentes:\n- Ayuntamiento de Petilla de Aragón, Conócenos: https://www.petilladearagon.org/conocenos/\n- Gran Enciclopedia de Navarra, Petilla de Aragón: http://www.enciclopedianavarra.com/?page_id=16673\n- Begoña Pro Uriarte, revista Historia (Dialnet): https://dialnet.unirioja.es/descarga/articulo/8276685.pdf\n- Trendencias, el pueblo navarro dentro de otra comunidad: https://www.trendencias.com/viajes/pueblo-encanto-navarra-que-esta-dentro-otra-comunidad-autonoma-culpa-deuda-medieval\n- Aragón Digital, el pueblo de Zaragoza que pertenece a Navarra: https://www.aragondigital.es/articulo/sociedad/zaragoza-es-aragon-pueblo-28-habitantes-que-pertenece-navarra/20250423103042918654.html\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #navarra #aragón #españa\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+     "tags": [
+      "geografía",
+      "historia",
+      "mapas",
+      "Navarra",
+      "Aragón",
+      "Petilla de Aragón",
+      "enclaves"
+     ]
+    }
+   }
+  },
+  {
+   "id": "30_tacna_arica",
+   "fecha": "2026-12-16",
+   "hora": "16:00",
+   "zona": "Europe/Madrid",
+   "estado_inicial": "pendiente_revision_humana",
+   "archivos": {
+    "con_musica": "videos/30_tacna_arica.mp4",
+    "portada": "portadas/30_tacna_arica_portada.png"
+   },
+   "version": "969abb39b455e76c",
+   "comentario_fijado": "¿Conocías el muelle peruano de Arica: sí o no?",
+   "plataformas": {
+    "youtube": {
+     "titulo": "Por qué Arica es chilena y Tacna peruana 🇨🇱🇵🇪🤯 Chile vs Perú",
+     "texto": "El Tratado de Ancón (1883) dejó Tacna y Arica en manos de Chile durante diez años, tras los cuales un plebiscito decidiría su dueño. Ese plebiscito nunca se celebró por falta de acuerdo, y el Tratado de Lima de 1929 las repartió: Tacna para Perú y Arica para Chile, que además debía construir en Arica un muelle al servicio de Perú.\n\nFuentes:\n- Office of the Historian (EE. UU.), laudo arbitral de 1925 con el art. 3 del Tratado de Ancón: https://history.state.gov/historicaldocuments/frus1925v01/d204\n- Memoria Chilena, Tacna y Arica: https://www.memoriachilena.gob.cl/602/w3-article-96351.html\n- Texto del Tratado de Lima de 1929 (Equipo Nizkor): https://derechos.org/nizkor/peru/doc/tratadolima.html\n- SUNAT, informe 061-2025 sobre el malecón de Arica: https://www.sunat.gob.pe/legislacion/oficiosAd/2025/2025-INF-061-340000.pdf\n- Energiminas, ampliación del muelle peruano en Arica (abril de 2026): https://energiminas.com/2026/04/21/impulsan-ampliacion-de-almacenaje-del-muelle-peruano-en-arica/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #perú #chile #tacna\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+     "tags": [
+      "geografía",
+      "historia",
+      "mapas",
+      "Perú",
+      "Chile",
+      "Tacna",
+      "Arica"
+     ]
+    }
+   }
+  },
+  {
+   "id": "31_guinea_espanol",
+   "fecha": "2026-12-17",
+   "hora": "16:00",
+   "zona": "Europe/Madrid",
+   "estado_inicial": "pendiente_revision_humana",
+   "archivos": {
+    "con_musica": "videos/31_guinea_espanol.mp4",
+    "portada": "portadas/31_guinea_espanol_portada.png"
+   },
+   "version": "991034f1b8f31bde",
+   "comentario_fijado": "¿Sabías que en Guinea Ecuatorial se habla español: sí o no?",
+   "plataformas": {
+    "youtube": {
+     "titulo": "Por qué en Guinea Ecuatorial se habla español 🇬🇶🇪🇸🤯",
+     "texto": "Guinea Ecuatorial es el único país africano independiente con el español como lengua oficial. En 1777-1778, los tratados de San Ildefonso y El Pardo entre España y Portugal incluyeron la cesión de Fernando Poo (Bioko) y Annobón a España, dentro de un reparto que también tocó Sudamérica: España devolvió la isla de Santa Catarina y se quedó con Colonia del Sacramento. Fue colonia española hasta 1968.\n\nFuentes:\n- Instituto Cervantes, El español en el mundo, Anuario 2024: https://cvc.cervantes.es/LENGUA/anuario/anuario_24/el_espanol_en_el_mundo_anuario_instituto_cervantes_2024.pdf\n- Ministerio de Asuntos Exteriores de España, ficha país de Guinea Ecuatorial: https://www.exteriores.gob.es/documents/fichaspais/guineaecuatorial_ficha%20pais.pdf\n- Juan B. Vilar (Universidad de Murcia), España en Guinea Ecuatorial: https://digitum.um.es/digitum/bitstream/10201/22006/1/03%20Espana%20en%20Guinea%20Ecuatorial.pdf\n- Wikipedia, Treaty of El Pardo (1778): https://en.wikipedia.org/wiki/Treaty_of_El_Pardo_(1778)\n- Wikipedia, First Treaty of San Ildefonso: https://en.wikipedia.org/wiki/First_Treaty_of_San_Ildefonso\n- Wikipedia, Equatorial Guinea: https://en.wikipedia.org/wiki/Equatorial_Guinea\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #guineaecuatorial #español #áfrica\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+     "tags": [
+      "geografía",
+      "historia",
+      "mapas",
+      "Guinea Ecuatorial",
+      "español",
+      "Portugal",
+      "Tratado de El Pardo"
+     ]
+    }
+   }
+  },
+  {
+   "id": "32_san_andres",
+   "fecha": "2026-12-18",
+   "hora": "16:00",
+   "zona": "Europe/Madrid",
+   "estado_inicial": "pendiente_revision_humana",
+   "archivos": {
+    "con_musica": "videos/32_san_andres.mp4",
+    "portada": "portadas/32_san_andres_portada.png"
+   },
+   "version": "fed24a45b6492ce2",
+   "comentario_fijado": "¿Has estado en San Andrés: sí o no?",
+   "plataformas": {
+    "youtube": {
+     "titulo": "Por qué San Andrés es de Colombia 🇨🇴🇳🇮🤯 Colombia vs Nicaragua",
+     "texto": "Según la Corte Internacional de Justicia, San Andrés está a unas 105 millas náuticas de Nicaragua y a unas 380 de Colombia. El tratado de 1928 reconoció las islas como colombianas; Nicaragua lo declaró nulo en 1980, pero la Corte lo consideró válido en 2007. En 2012 la Corte dio a Nicaragua una amplia zona marítima, y Colombia rechazó esa parte del fallo.\n\nFuentes:\n- Corte Internacional de Justicia, sentencia de 2012 (Nicaragua c. Colombia): https://api.icj-cij.org/sites/default/files/case-related/124/124-20121119-JUD-01-00-EN.pdf\n- Corte Internacional de Justicia, excepciones preliminares (2007): https://icj-cij.org/node/101775\n- Corte Internacional de Justicia, resumen de la sentencia de 2012: https://icj-cij.org/node/103952\n- Wikipedia, Esguerra-Bárcenas Treaty: https://en.wikipedia.org/wiki/Esguerra-B%C3%A1rcenas_Treaty\n- Vanguardia, «Colombia rechazó el fallo de La Haya» (20/11/2012): https://www.vanguardia.com/mundo/2012/11/20/colombia-rechazo-el-fallo-de-la-haya/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #colombia #nicaragua #sanandrés\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+     "tags": [
+      "geografía",
+      "historia",
+      "mapas",
+      "Colombia",
+      "Nicaragua",
+      "San Andrés",
+      "La Haya"
+     ]
+    }
+   }
   }
  ]
 }
