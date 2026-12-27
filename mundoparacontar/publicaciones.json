@@ -1,1048 +1,1191 @@
 {
- "marca": "Mundo para contar",
- "base_url": "https://raw.githubusercontent.com/lero1313/iasinhumo-videos/main/mundoparacontar/",
- "metricool_blog_id": "8107815",
- "redes": [
-  "youtube"
- ],
- "notas": "Fuente única para el agente de publicación de Mundo para contar (solo YouTube por ahora). La oficina añade aquí cada vídeo al subirlo; 'version' cambia si cambia el archivo. Rutas relativas a base_url.",
- "horas_por_red": {
-  "youtube": "17:00"
- },
- "videos": [
-  {
-   "id": "02_bolivia_mar",
-   "fecha": "2026-11-15",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/02_bolivia_mar.mp4",
-    "portada": "portadas/02_bolivia_mar_portada.png"
-   },
-   "version": "f708018a2e297b5c",
-   "comentario_fijado": "¿Sabías que Bolivia tuvo mar?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué Bolivia no tiene mar 🇧🇴🌊",
-     "texto": "Bolivia nació en 1825 con costa en el Pacífico. Tras la Guerra del Pacífico (1879-1884) perdió unos 120.000 km² y 400 km de costa, y el tratado de 1904 fijó la frontera actual. Bolivia sigue reclamando una salida soberana al mar; Chile sostiene que el tratado lo resolvió, y en 2018 la Corte Internacional de Justicia falló que Chile no está obligado a negociar.\n\nFuentes:\n- BBC Mundo (Prensa Libre): https://www.prensalibre.com/?p=438506\n- El Orden Mundial: https://elordenmundial.com/bolivia-y-chile-mirando-hacia-el-mar/\n- Bloomberg Línea: https://www.bloomberglinea.com/latinoamerica/bolivia/cuanto-pierde-bolivia-por-no-tener-salida-al-mar-el-costo-de-la-geografia/\n- Billiken: https://billiken.lat/el-mundo/por-que-bolivia-no-tiene-salida-al-mar/\n- La Jornada: fallo de la CIJ (12 votos contra 3): https://www.jornada.com.mx/2018/10/06/opinion/022a1mun\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #bolivia #chile #guerradelpacífico\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Bolivia",
-      "Chile",
-      "Guerra del Pacífico",
-      "curiosidades"
-     ]
-    }
-   }
+  "marca": "Mundo para contar",
+  "base_url": "https://raw.githubusercontent.com/lero1313/iasinhumo-videos/main/mundoparacontar/",
+  "metricool_blog_id": "8107815",
+  "redes": [
+    "youtube"
+  ],
+  "notas": "Fuente única para el agente de publicación de Mundo para contar (solo YouTube por ahora). La oficina añade aquí cada vídeo al subirlo; 'version' cambia si cambia el archivo. Rutas relativas a base_url.",
+  "horas_por_red": {
+    "youtube": "17:00"
   },
-  {
-   "id": "01_llivia",
-   "fecha": "2026-11-16",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/01_llivia.mp4",
-    "portada": "portadas/01_llivia_portada.png"
-   },
-   "version": "bf3bcc9d24cd0bf5",
-   "comentario_fijado": "¿Conocías otro pueblo con una historia así?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "El pueblo español rodeado por Francia 🇪🇸🇫🇷 Llívia",
-     "texto": "Llívia es un pedazo de España rodeado por Francia. En el Tratado de los Pirineos (1659) España cedió el Rosellón y 33 pueblos de la Cerdaña, pero Llívia tenía el título de villa, no de pueblo, y en 1660 se quedó en España.\n\nFuentes:\n- Xataka: https://www.xataka.com/magnet/hay-ciudad-que-se-quedo-espana-palabra-hoy-trozo-territorio-espanol-rodeado-francia\n- Billiken: https://billiken.lat/el-mundo/llivia-el-increible-pueblo-de-espana-que-esta-totalmente-rodeado-por-francia/\n- Moncloa.com: https://www.moncloa.com/2025/08/21/playa-francia-costa-brava-3256998/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #españa #francia #llívia\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "España",
-      "Francia",
-      "Llívia",
-      "curiosidades"
-     ]
+  "videos": [
+    {
+      "id": "02_bolivia_mar",
+      "fecha": "2026-11-15",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/02_bolivia_mar.mp4",
+        "portada": "portadas/02_bolivia_mar_portada.png"
+      },
+      "version": "f708018a2e297b5c",
+      "comentario_fijado": "¿Sabías que Bolivia tuvo mar?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué Bolivia no tiene mar 🇧🇴🌊",
+          "texto": "Bolivia nació en 1825 con costa en el Pacífico. Tras la Guerra del Pacífico (1879-1884) perdió unos 120.000 km² y 400 km de costa, y el tratado de 1904 fijó la frontera actual. Bolivia sigue reclamando una salida soberana al mar; Chile sostiene que el tratado lo resolvió, y en 2018 la Corte Internacional de Justicia falló que Chile no está obligado a negociar.\n\nFuentes:\n- BBC Mundo (Prensa Libre): https://www.prensalibre.com/?p=438506\n- El Orden Mundial: https://elordenmundial.com/bolivia-y-chile-mirando-hacia-el-mar/\n- Bloomberg Línea: https://www.bloomberglinea.com/latinoamerica/bolivia/cuanto-pierde-bolivia-por-no-tener-salida-al-mar-el-costo-de-la-geografia/\n- Billiken: https://billiken.lat/el-mundo/por-que-bolivia-no-tiene-salida-al-mar/\n- La Jornada: fallo de la CIJ (12 votos contra 3): https://www.jornada.com.mx/2018/10/06/opinion/022a1mun\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #bolivia #chile #guerradelpacífico\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Bolivia",
+            "Chile",
+            "Guerra del Pacífico",
+            "curiosidades"
+          ]
+        }
+      }
+    },
+    {
+      "id": "01_llivia",
+      "fecha": "2026-11-16",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/01_llivia.mp4",
+        "portada": "portadas/01_llivia_portada.png"
+      },
+      "version": "bf3bcc9d24cd0bf5",
+      "comentario_fijado": "¿Conocías otro pueblo con una historia así?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "El pueblo español rodeado por Francia 🇪🇸🇫🇷 Llívia",
+          "texto": "Llívia es un pedazo de España rodeado por Francia. En el Tratado de los Pirineos (1659) España cedió el Rosellón y 33 pueblos de la Cerdaña, pero Llívia tenía el título de villa, no de pueblo, y en 1660 se quedó en España.\n\nFuentes:\n- Xataka: https://www.xataka.com/magnet/hay-ciudad-que-se-quedo-espana-palabra-hoy-trozo-territorio-espanol-rodeado-francia\n- Billiken: https://billiken.lat/el-mundo/llivia-el-increible-pueblo-de-espana-que-esta-totalmente-rodeado-por-francia/\n- Moncloa.com: https://www.moncloa.com/2025/08/21/playa-francia-costa-brava-3256998/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #españa #francia #llívia\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "España",
+            "Francia",
+            "Llívia",
+            "curiosidades"
+          ]
+        }
+      }
+    },
+    {
+      "id": "03_isla_faisanes",
+      "fecha": "2026-11-17",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/03_isla_faisanes.mp4",
+        "portada": "portadas/03_isla_faisanes_portada.png"
+      },
+      "version": "7b13d63b43a09802",
+      "comentario_fijado": "¿Conoces algún otro lugar que cambie de país?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "La isla que cambia de país cada 6 meses 🇪🇸🇫🇷",
+          "texto": "La isla de los Faisanes, en el río Bidasoa entre Irún y Hendaya, mide menos de una hectárea. Allí se firmó el Tratado de los Pirineos (1659); el Tratado de Bayona (1856) la convirtió en condominio y desde 1901 es española de febrero a julio y francesa de agosto a enero.\n\nFuentes:\n- Idealista: https://www.idealista.com/news/node/843905\n- Público: https://www.publico.es/internacional/espana-traspasa-francia-jurisdiccion-isla-faisanes-cada-seis-meses.html\n- Vozpópuli: https://www.vozpopuli.com/internacional/esta-isla-pertenece-medio-ano-espana-medio-ano-francia-sg.html\n- iAgua: https://www.iagua.es/blogs/laura-f-zarza/isla-faisanes-espana-y-francia-mitad-agua/\n- Expreso: https://www.expreso.ec/actualidad/islote-espana-francia-seis-meses-79101.html\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #españa #francia #isladelosfaisanes\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "España",
+            "Francia",
+            "Isla de los Faisanes",
+            "curiosidades"
+          ]
+        }
+      }
+    },
+    {
+      "id": "04_brasil_portugues",
+      "fecha": "2026-11-18",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/04_brasil_portugues.mp4",
+        "portada": "portadas/04_brasil_portugues_portada.png"
+      },
+      "version": "2c40351e6140fb21",
+      "comentario_fijado": "¿Sabías de dónde venía el portugués de Brasil?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué Brasil habla portugués 🇧🇷🇵🇹",
+          "texto": "En 1494, Castilla y Portugal firmaron el Tratado de Tordesillas: un meridiano a 370 leguas al oeste de Cabo Verde (unos 46° 37' oeste) separaba lo castellano de lo portugués. La costa de Brasil quedaba al este, y en 1500 Cabral la reclamó para Portugal.\n\nFuentes:\n- Memoria Chilena: https://www.memoriachilena.gob.cl/602/w3-article-98037.html\n- World History Encyclopedia: https://www.worldhistory.org/audioplayer/es/1-19935/\n- BBC Mundo (24horas): https://www.24horas.cl/internacional/noticias-bbc/el-dia-hace-529-anos-que-portugal-y-espana-nuevo-mundo\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #brasil #portugal #tordesillas\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Brasil",
+            "Portugal",
+            "Tordesillas",
+            "curiosidades"
+          ]
+        }
+      }
+    },
+    {
+      "id": "05_rusia_husos",
+      "fecha": "2026-11-19",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/05_rusia_husos.mp4",
+        "portada": "portadas/05_rusia_husos_portada.png"
+      },
+      "version": "9abe66e3caaab8d4",
+      "comentario_fijado": "¿Te imaginas diez horas de diferencia dentro del mismo país?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "El país con 11 husos horarios 🇷🇺⏰",
+          "texto": "Rusia usa 11 husos horarios, de UTC+2 en Kaliningrado a UTC+12 en Kamchatka: cuando en Moscú son las 12:00, en Kamchatka son las 21:00. Entre 2010 y 2014 tuvo nueve; una ley de 2014 recuperó las once y fijó que no se cambia la hora en verano.\n\nFuentes:\n- Tonkosti (en ruso): https://tonkosti.ru/%D0%96%D1%83%D1%80%D0%BD%D0%B0%D0%BB/%D0%9F%D0%BE%D1%87%D0%B5%D0%BC%D1%83_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F_%D0%B8%D0%BC%D0%B5%D0%B5%D1%82_11_%D1%87%D0%B0%D1%81%D0%BE%D0%B2%D1%8B%D1%85_%D0%BF%D0%BE%D1%8F%D1%81%D0%BE%D0%B2\n- The Globalist: https://www.theglobalist.com/?p=57897\n- Dados Mundiais: https://www.dadosmundiais.com/europa/russia/fusos-horarios.php\n- NewsX: https://www.newsx.com/world/this-is-the-only-european-country-which-has-11-time-zones-123461\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #mapas #rusia #husoshorarios #récords #curiosidades\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "mapas",
+            "Rusia",
+            "husos horarios",
+            "récords",
+            "curiosidades"
+          ]
+        }
+      }
+    },
+    {
+      "id": "06_canarias_hora",
+      "fecha": "2026-11-20",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/06_canarias_hora.mp4",
+        "portada": "portadas/06_canarias_hora_portada.png"
+      },
+      "version": "94ed23cc108988a8",
+      "comentario_fijado": "¿Tú cambiarías la hora de la Península o la dejarías así?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué en Canarias es una hora menos 🇪🇸🕐",
+          "texto": "El real decreto de 1900 puso la hora de Greenwich en la Península y Baleares, pero se olvidó de Canarias. Las islas siguieron con su hora solar hasta 1922, cuando otro decreto las puso una hora por detrás. En 1940 la Península adelantó a la hora de Europa central y Canarias también adelantó la suya, así que la diferencia se mantuvo.\n\nFuentes:\n- Universidad de Las Palmas de Gran Canaria: «Una hora menos en Canarias»: https://mdc.ulpgc.es/files/original/3e56caa413d49fb92d77af4146962383e020b9d7.pdf\n- Vozpópuli: https://www.vozpopuli.com/espana/canarias/el-decreto-olvidado-que-regalo-una-hora-menos-a-canarias.html\n- Wikipedia: Time in Spain: https://en.wikipedia.org/wiki/Time_in_Spain\n- Euronews: https://es.euronews.com/2026/03/27/bulo-huso-horario-nazi-espana-roba-sueno-alinea-europa\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #canarias #españa #horario\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Canarias",
+            "España",
+            "horario",
+            "curiosidades"
+          ]
+        }
+      }
+    },
+    {
+      "id": "07_baarle_enclaves",
+      "fecha": "2026-11-21",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/07_baarle_enclaves.mp4",
+        "portada": "portadas/07_baarle_enclaves_portada.png"
+      },
+      "version": "2699d978839b469f",
+      "comentario_fijado": "¿Vivirías en una casa con una frontera en medio?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "La frontera que pasa por dentro de las casas 🇧🇪🇳🇱",
+          "texto": "Baarle son dos municipios mezclados: Baarle-Hertog (Bélgica) y Baarle-Nassau (Países Bajos). Bélgica tiene allí 22 enclaves dentro de Países Bajos, y dentro de ellos hay 7 enclaves neerlandeses. La frontera no quedó fijada del todo hasta 1995, y en las casas partidas el país lo decide la puerta principal.\n\nFuentes:\n- Swissinfo: https://www.swissinfo.ch/spa/c%c3%b3mo-gestionar-una-pandemia-en-baarle-el-pueblo-de-las-mil-fronteras/46583500\n- La Opinión (BBC): https://laopinion.com/?p=1974114\n- Touring (en neerlandés): https://www.touring.be/nl/node/4453\n- Dutch Genealogy: https://www.dutchgenealogy.nl/the-bizarre-borders-of-baarle/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #mapas #bélgica #paísesbajos #baarle #fronteras\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "mapas",
+            "Bélgica",
+            "Países Bajos",
+            "Baarle",
+            "fronteras",
+            "curiosidades"
+          ]
+        }
+      }
+    },
+    {
+      "id": "08_uruguay_tapon",
+      "fecha": "2026-11-22",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/08_uruguay_tapon.mp4",
+        "portada": "portadas/08_uruguay_tapon_portada.png"
+      },
+      "version": "e3127039b9a0f5a7",
+      "comentario_fijado": "¿Conocías el origen de Uruguay?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué existe Uruguay 🇺🇾",
+          "texto": "Las Provincias Unidas del Río de la Plata y el Imperio del Brasil se disputaron la Banda Oriental en la Guerra del Brasil (1825-1828). Con la mediación británica de John Ponsonby, el 27 de agosto de 1828 firmaron la Convención Preliminar de Paz, que creó un Estado independiente. Muchos lo describen como estado tapón; otros historiadores subrayan que ya existía un fuerte deseo de independencia.\n\nFuentes:\n- La Nación: https://www.lanacion.com.ar/opinion/la-larga-gestacion-del-uruguay-independiente-nid02092024/\n- Contenidos educativos (Uruguay): Lord Ponsonby: https://contenidoseducativosdigitales.edu.uy/files/058-lord-ponsonby.pdf\n- Ana Frega, Estudos Ibero-Americanos: https://www.redalyc.org/pdf/1346/134612638003.pdf\n- El Observador: https://www.elobservador.com.uy/nota/los-ingleses-y-la-independencia-oriental-201767500/amp\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #uruguay #argentina #brasil\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Uruguay",
+            "Argentina",
+            "Brasil",
+            "curiosidades"
+          ]
+        }
+      }
+    },
+    {
+      "id": "09_trevino",
+      "fecha": "2026-11-23",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/09_trevino.mp4",
+        "portada": "portadas/09_trevino_portada.png"
+      },
+      "version": "9d3d2999fc6f20a8",
+      "comentario_fijado": "¿Treviño debería seguir en Burgos o pasar a Álava?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "El trozo de Castilla rodeado por el País Vasco 🇪🇸🤯 Burgos vs Álava",
+          "texto": "El Condado de Treviño pertenece a Burgos, pero está completamente rodeado por Álava. Fundado hacia 1161 por Sancho VI de Navarra, pasó a Castilla en 1200 y se quedó en Burgos con la división provincial de 1833. Hoy la mayoría de los partidos de Álava quieren integrarlo, y Burgos y la Junta de Castilla y León defienden que siga como está.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Trevi%C3%B1o_enclave\n- Wikipedia: https://en.wikipedia.org/wiki/Condado_de_Trevi%C3%B1o\n- Wikipedia: https://en.wikipedia.org/wiki/Trevi%C3%B1o_enclave_dispute\n- Foro-ciudad: https://www.foro-ciudad.com/burgos/condado-de-trevino/habitantes.html\n- Foro-ciudad: https://www.foro-ciudad.com/burgos/la-puebla-de-arganzon/habitantes.html\n- Orain: https://orain.eus/es/politica/2026/10/15/condado-trevino-la-puebla-arganzon-aprueban-solicitar-una-consulta-su-integracion-en-alava/\n- elDiario.es: https://www.eldiario.es/euskadi/alaves-abascal-lleva-campana-castilla-leon-trevino-defender-burgos-medio-protestas_1_13058586.html\n- Universidad de Burgos: https://riubu.ubu.es/bitstream/handle/10259.4/1861/0211-8998_n193_p387-392.pdf?sequence=1\n- El Demócrata: https://www.democrata.es/politica/la-junta-de-castilla-y-leon-recurrira-a-todas-las-vias-para-salvaguardar-la-integridad-territorial-ante-la-consulta-en-trevino/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #españa #treviño #burgos #álava\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Treviño",
+            "Burgos",
+            "Álava",
+            "enclaves"
+          ]
+        }
+      }
+    },
+    {
+      "id": "10_panama_colombia",
+      "fecha": "2026-11-24",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/10_panama_colombia.mp4",
+        "portada": "portadas/10_panama_colombia_portada.png"
+      },
+      "version": "21ae6cf207b46c1d",
+      "comentario_fijado": "¿Sabías que Panamá había sido parte de Colombia?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Cuando Panamá era parte de Colombia 🇵🇦🇨🇴🤯",
+          "texto": "Hasta 1903, Panamá formaba parte de Colombia. Tras el rechazo colombiano al tratado del canal, Panamá declaró su independencia el 3 de noviembre de 1903 y, quince días después, Estados Unidos obtuvo el control de la Zona del Canal, que pasó a Panamá el 31 de diciembre de 1999.\n\nFuentes:\n- Office of the Historian: https://www.history.state.gov/milestones/1899-1913/panama-canal\n- Wikipedia: https://www.wikiwand.com/en/articles/Independence_of_Panama\n- Britannica, Hay–Bunau-Varilla Treaty: https://britannica.com/event/Hay-Bunau-Varilla-Treaty\n- Britannica, Timeline of the Panama Canal: https://www.britannica.com/story/timeline-and-map-of-the-panama-canal\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #panamá #colombia #canaldepanamá\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Panamá",
+            "Colombia",
+            "Canal de Panamá",
+            "curiosidades"
+          ]
+        }
+      }
+    },
+    {
+      "id": "11_kaliningrado",
+      "fecha": "2026-11-25",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/11_kaliningrado.mp4",
+        "portada": "portadas/11_kaliningrado_portada.png"
+      },
+      "version": "865f2f67b77849a2",
+      "comentario_fijado": "¿Conocías este pedazo de Rusia en mitad de Europa?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "El trozo de Rusia que no toca Rusia 🇷🇺🤯 Kaliningrado",
+          "texto": "Kaliningrado, la antigua Königsberg fundada en 1255, fue capital de Prusia Oriental y la ciudad de Kant. En 1945 pasó a la Unión Soviética y hoy es un exclave ruso entre Polonia y Lituania, a 65 km de Bielorrusia por el corredor de Suwałki.\n\nFuentes:\n- Britannica, Kaliningrad: https://www.britannica.com/place/Kaliningrad\n- Wikipedia: https://en.wikipedia.org/wiki/Kaliningrad\n- Wikipedia: https://en.wikipedia.org/wiki/Kaliningrad_Oblast\n- Wikipedia: https://en.wikipedia.org/wiki/Suwa%C5%82ki_Gap\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #kaliningrado #rusia #europa\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Kaliningrado",
+            "Rusia",
+            "Königsberg",
+            "exclave"
+          ]
+        }
+      }
+    },
+    {
+      "id": "12_provincias_1833",
+      "fecha": "2026-11-26",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/12_provincias_1833.mp4",
+        "portada": "portadas/12_provincias_1833_portada.png"
+      },
+      "version": "554a90cff7c7065e",
+      "comentario_fijado": "¿Cambiarías alguna frontera de tu provincia?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué España tiene estas provincias 🇪🇸🤯",
+          "texto": "El 30 de noviembre de 1833, el ministro Javier de Burgos firmó el real decreto que dividió España en 49 provincias, basado en gran parte en la división de 1822. En 1927 Canarias se partió en dos y llegamos a las 50 de hoy.\n\nFuentes:\n- E. Orduña Rebollo, Fundación Democracia y Gobierno Local: https://gobiernolocal.org/publicaciones/2025/03_claves47_capitulo3.pdf\n- Wikipedia: https://en.wikipedia.org/wiki/1833_territorial_division_of_Spain\n- Universidad de La Laguna: https://riull.ull.es/xmlui/bitstream/handle/915/6567/La+Dictadura+de+Primo+de+Rivera.+Una+solucion+al+Pleito+Insular..pdf?sequence=1\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #españa #provincias #1833\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "España",
+            "provincias",
+            "Javier de Burgos",
+            "curiosidades"
+          ]
+        }
+      }
+    },
+    {
+      "id": "13_chile_alargado",
+      "fecha": "2026-11-27",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/13_chile_alargado.mp4",
+        "portada": "portadas/13_chile_alargado_portada.png"
+      },
+      "version": "5eae4937621ef448",
+      "comentario_fijado": "¿Te imaginabas que Chile fuera tan largo?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué Chile es tan alargado 🇨🇱🤯",
+          "texto": "Chile mide unos 4.270 km de norte a sur y unos 200 km de ancho medio. La cordillera de los Andes marca su frontera con Argentina desde el tratado de 1881, y la Guerra del Pacífico le dio Tarapacá y Antofagasta.\n\nFuentes:\n- Memoria Chilena: https://www.memoriachilena.gob.cl/602/w3-article-94271.html\n- Wikipedia: https://www.wikiwand.com/en/articles/Geography_of_Chile\n- Memoria Chilena, Tratado de Límites de 1881: https://www.memoriachilena.gob.cl/602/w3-article-92197.html\n- Britannica, War of the Pacific: https://www.britannica.com/event/War-of-the-Pacific\n- Wikipedia: https://en.wikipedia.org/wiki/Treaty_of_Peace_and_Friendship_(1904)\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #chile #andes #latinoamérica\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Chile",
+            "Andes",
+            "Guerra del Pacífico",
+            "curiosidades"
+          ]
+        }
+      }
+    },
+    {
+      "id": "14_frontera_canada_eeuu",
+      "fecha": "2026-11-28",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/14_frontera_canada_eeuu.mp4",
+        "portada": "portadas/14_frontera_canada_eeuu_portada.png"
+      },
+      "version": "6e690d81d0f94eb5",
+      "comentario_fijado": "¿Qué otra frontera curiosa te gustaría ver?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "La frontera más larga del mundo 🇨🇦🇺🇸🤯 Canadá vs EE. UU.",
+          "texto": "La frontera entre Canadá y Estados Unidos mide 8.891 km, según la International Boundary Commission. Gran parte sigue el paralelo 49, fijado en 1818 y 1846, y en Alaska el meridiano 141. Y esconde un rincón curioso: el Northwest Angle.\n\nFuentes:\n- International Boundary Commission, datos curiosos: https://internationalboundarycommission.org/en/the-boundary-and-you/interesting-facts.php\n- International Boundary Commission, sección del meridiano 141: https://www.internationalboundarycommission.org/en/maps-coordinates/maps/section-h.php\n- Wikipedia: https://www.wikiwand.com/en/articles/US-Canada_border\n- The Canadian Encyclopedia, Oregon Treaty: https://www.thecanadianencyclopedia.ca/en/article/oregon-treaty\n- National Archives: https://archives.gov/milestone-documents/check-for-the-purchase-of-alaska\n- Wikipedia: https://www.wikiwand.com/en/articles/Northwest_Angle\n- MNopedia: https://www.mnhs.org/mnopedia/search/index/thing/minnesota-state-boundaries\n- Star Tribune, el mapa de 1755 usado en 1783: https://www.startribune.com/historian-battles-the-legend-of-minnesota-s-northwest-angle/504269642\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #canadá #estadosunidos #fronteras\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Canadá",
+            "Estados Unidos",
+            "fronteras",
+            "récords"
+          ]
+        }
+      }
+    },
+    {
+      "id": "15_olivenza",
+      "fecha": "2026-11-29",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/15_olivenza.mp4",
+        "portada": "portadas/15_olivenza_portada.png"
+      },
+      "version": "96d78f8b98663a47",
+      "comentario_fijado": "¿Conocías la historia de Olivenza?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Olivenza, ¿española o portuguesa? 🇪🇸🇵🇹🤯 España vs Portugal",
+          "texto": "Olivenza fue portuguesa desde 1297 y pasó a España con el Tratado de Badajoz de 1801, tras la Guerra de las Naranjas. España considera que es española; Portugal no reconoce esa soberanía, aunque su Gobierno dice que el tema no está en su agenda.\n\nFuentes:\n- El Español, Guerra de las Naranjas: https://elespanol.com/historia/20231016/guerra-espana-portugal-solo-dias-resultado-enfurecio-napoleon-bonaparte/801670031_0.html\n- elDiario.es: https://www.eldiario.es/extremadura/politica/ministro-exteriores-portugues-olivenza-no-agenda_1_11668756.amp.html\n- Acta Final del Congreso de Viena: https://e-archiv.li/files/1815_06_09_Wiener_Kongress_Akte.pdf\n- Diário de Notícias: https://www.dn.pt/internacional/madrid-defende-olivenca-espanhola-e-promocao-da-sua-singularidade\n- Junta de Extremadura, Decreto 52/2009: https://doe.juntaex.es/pdfs/doe/2009/540o/09040055.pdf\n- Wikipedia: https://en.wikipedia.org/wiki/Treaty_of_Badajoz_(1801)\n- CIA World Factbook vía IndexMundi, Portugal no reconoce la soberanía española: https://www.indexmundi.com/Portugal/disputes_international.html\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #olivenza #españa #portugal\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Olivenza",
+            "España",
+            "Portugal",
+            "fronteras"
+          ]
+        }
+      }
+    },
+    {
+      "id": "16_andorra",
+      "fecha": "2026-11-30",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/16_andorra.mp4",
+        "portada": "portadas/16_andorra_portada.png"
+      },
+      "version": "efa3a5c4492c373e",
+      "comentario_fijado": "¿Sabías que el presidente de Francia también es príncipe de Andorra?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "El país con dos jefes de Estado y ninguno es de allí 🇦🇩🤯",
+          "texto": "Andorra tiene dos copríncipes desde el pareatge de 1278: el obispo de Urgell y, desde 1607, el jefe de Estado francés (hoy, el presidente de Francia). Hasta 1993 pagaba un tributo en años alternos, y la Constitución de ese año la convirtió en un coprincipado parlamentario.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Co-princes_of_Andorra\n- Wikipedia: https://en.wikipedia.org/wiki/Andorra\n- Wikipedia: https://en.wikipedia.org/wiki/History_of_Andorra\n- Consell General d'Andorra: https://www.consellgeneral.ad/fitxers/documents/consell-en-la-historia/5-els-senyors-dandorra\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #andorra #pirineos #curiosidades\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Andorra",
+            "copríncipes",
+            "curiosidades"
+          ]
+        }
+      }
+    },
+    {
+      "id": "17_gran_colombia",
+      "fecha": "2026-12-01",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/17_gran_colombia.mp4",
+        "portada": "portadas/17_gran_colombia_portada.png"
+      },
+      "version": "6fbe9d2c11be12fa",
+      "comentario_fijado": "¿Te imaginas este país unido hoy?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Cuando Colombia, Venezuela y Ecuador eran un solo país 🇨🇴🇻🇪🇪🇨🤯",
+          "texto": "La República de Colombia, hoy llamada Gran Colombia, se proclamó en Angostura en 1819 y se organizó en Cúcuta en 1821, con capital en Bogotá. En 1830 Venezuela y Ecuador se separaron, y el núcleo central pasó a llamarse República de la Nueva Granada.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Gran_Colombia\n- Britannica: https://www.britannica.com/place/Gran-Colombia\n- Encyclopedia.com: https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/gran-colombia\n- Wikipedia: https://en.wikipedia.org/wiki/Dissolution_of_Gran_Colombia\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #grancolombia #colombia #venezuela #ecuador\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Gran Colombia",
+            "Colombia",
+            "Venezuela",
+            "Ecuador"
+          ]
+        }
+      }
+    },
+    {
+      "id": "18_diomedes",
+      "fecha": "2026-12-02",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/18_diomedes.mp4",
+        "portada": "portadas/18_diomedes_portada.png"
+      },
+      "version": "8576dc11409b4ba0",
+      "comentario_fijado": "¿Te gustaría ver el mañana desde tu ventana?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Dos islas a 4 km y casi un día de diferencia 🇷🇺🇺🇸🤯",
+          "texto": "La Gran Diómedes (Rusia) y la Pequeña Diómedes (EE. UU.) están a unos 3,8 km, separadas por la frontera y la línea internacional de cambio de fecha: la Grande va 21 horas por delante (20 en verano). La frontera se trazó entre ellas con la compra de Alaska en 1867.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Diomede_Islands\n- Wikipedia: https://en.wikipedia.org/wiki/Big_Diomede_Island\n- NASA Earth Observatory: https://science.nasa.gov/earth/earth-observatory/yesterday-and-tomorrow-islands-91638/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #mapas #rusia #alaska #estrechodebering #curiosidades\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "mapas",
+            "Rusia",
+            "Estados Unidos",
+            "Diómedes",
+            "cambio de fecha",
+            "curiosidades"
+          ]
+        }
+      }
+    },
+    {
+      "id": "19_ceuta_portuguesa",
+      "fecha": "2026-12-03",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/19_ceuta_portuguesa.mp4",
+        "portada": "portadas/19_ceuta_portuguesa_portada.png"
+      },
+      "version": "b5ea705ab0c4d177",
+      "comentario_fijado": "¿Sabías que Ceuta había sido portuguesa?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "La ciudad española que fue portuguesa más de 200 años 🇪🇸🇵🇹🤯",
+          "texto": "Portugal conquistó Ceuta en 1415. Tras la unión de coronas de 1580 y la rebelión portuguesa de 1640, Ceuta no reconoció a Juan IV; su paso a Castilla se oficializó en 1656 y Portugal lo aceptó en el Tratado de Lisboa de 1668. Hoy es una ciudad autónoma española, que Marruecos reclama.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Conquest_of_Ceuta\n- Diário de Notícias: https://www.dn.pt/internacional/ceuta-foi-a-nica-cidade-do-imprio-portugus-que-no-reconheceu-joo-iv-como-rei-em-1640\n- El Faro de Ceuta: https://elfarodeceuta.es/ceuta-renuncio-portugal-hacerse-espanola/amp/\n- El Debate: https://www.eldebate.com/historia/20260802/ceuta-melilla-no-son-colonias-asi-pasaron-espanolas-siglos-antes-existiera-marruecos_445972.html\n- Canal 26: https://www.canal26.com/historia/2026/07/31/ceuta-la-ciudad-espanola-en-africa-que-marruecos-reclama-y-que-nacio-entre-conquistas-tratados-y-fronteras-calientes/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #ceuta #españa #portugal\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Ceuta",
+            "España",
+            "Portugal",
+            "curiosidades"
+          ]
+        }
+      }
+    },
+    {
+      "id": "20_acre",
+      "fecha": "2026-12-04",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/20_acre.mp4",
+        "portada": "portadas/20_acre_portada.png"
+      },
+      "version": "929e4127dd8b9ca3",
+      "comentario_fijado": "¿Sabías que Acre había sido boliviano?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "El estado de Brasil que fue boliviano 🇧🇷🇧🇴🤯 Brasil vs Bolivia",
+          "texto": "Acre era boliviano hasta la Guerra del Acre (1899-1903), en plena fiebre del caucho. Con el Tratado de Petrópolis, el 17 de noviembre de 1903, Bolivia lo cedió a Brasil a cambio de tierras en Mato Grosso, 2 millones de libras y el ferrocarril Madeira-Mamoré, terminado en 1912.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Acre_War\n- Wikipedia: https://en.wikipedia.org/wiki/Treaty_of_Petr%C3%B3polis\n- Infopédia: https://www.infopedia.pt/$tratado-de-petropolis?intlink=true\n- ONU: https://treaties.un.org/doc/Publication/UNTS/Volume%20888/volume-888-II-698-Other.pdf\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #brasil #bolivia #acre\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Acre",
+            "Brasil",
+            "Bolivia",
+            "curiosidades"
+          ]
+        }
+      }
+    },
+    {
+      "id": "21_bir_tawil",
+      "fecha": "2026-12-05",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/21_bir_tawil.mp4",
+        "portada": "portadas/21_bir_tawil_portada.png"
+      },
+      "version": "9c61f8dd6516ed03",
+      "comentario_fijado": "¿Te quedarías con Bir Tawil?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "La tierra que ningún país quiere 🇪🇬🇸🇩🤯 Egipto vs Sudán",
+          "texto": "Bir Tawil (2.060 km²) queda entre la frontera de 1899 (paralelo 22) y la línea administrativa británica de 1902. Egipto defiende la primera y Sudán la segunda: los dos reclaman el triángulo de Halaib, unas diez veces más grande y hoy administrado por Egipto, y ninguno reclama Bir Tawil.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Bir_Tawil\n- Wikipedia: https://en.wikipedia.org/wiki/Halaib_Triangle\n- Wikipedia: https://en.wikipedia.org/wiki/Egypt%E2%80%93Sudan_border\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #mapas #birtawil #egipto #sudan #fronteras\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "mapas",
+            "Bir Tawil",
+            "Egipto",
+            "Sudán",
+            "fronteras",
+            "curiosidades"
+          ]
+        }
+      }
+    },
+    {
+      "id": "22_rincon_ademuz",
+      "fecha": "2026-12-06",
+      "hora": "17:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/22_rincon_ademuz.mp4",
+        "portada": "portadas/22_rincon_ademuz_portada.png"
+      },
+      "version": "05724e7ea649740f",
+      "comentario_fijado": "¿Conocías este rincón valenciano?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "El trozo de Valencia que no toca Valencia 🇪🇸🤯",
+          "texto": "El Rincón de Ademuz es un enclave de la provincia de Valencia entre Cuenca y Teruel, con siete municipios y el río Turia. Conquistado en 1210, quedó en el Reino de Valencia, aislado cuando Arcos de las Salinas pasó a Aragón, y la división de 1833 lo mantuvo en Valencia. Allí está el Calderón, techo de la Comunidad Valenciana.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Rinc%C3%B3n_de_Ademuz\n- EcuRed: https://www.ecured.cu/Rinc%C3%B3n_de_Ademuz\n- El Debate: https://www.eldebate.com/espana/comunidad-valenciana/valencia/20231103/hay-comarca-valenciana-dentro-cuenca-teruel_150622.html\n- Diputación de Valencia: https://turisme.dival.es/wp-content/uploads/2021/12/Ademuz_Connecta.pdf\n- Escapada Rural: https://www.escapadarural.com/blog/enclaves-de-espana-territorios-que-no-estan-donde-toca/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #valencia #ademuz #enclaves\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Rincón de Ademuz",
+            "Valencia",
+            "enclaves",
+            "curiosidades"
+          ]
+        }
+      }
+    },
+    {
+      "id": "24_gibraltar",
+      "fecha": "2026-12-08",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/24_gibraltar.mp4",
+        "portada": "portadas/24_gibraltar_portada.png"
+      },
+      "version": "fca24c6b8543f14b",
+      "comentario_fijado": "¿Has estado en Gibraltar: sí o no?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué Gibraltar es británico 🇪🇸🇬🇧🤯 España vs Reino Unido",
+          "texto": "Una flota angloholandesa tomó Gibraltar en 1704, en la Guerra de Sucesión, y el Tratado de Utrecht (1713) cedió a Gran Bretaña la ciudad, el castillo y el puerto. España reclama la soberanía y sostiene que el istmo, donde está el aeropuerto, nunca se cedió; Reino Unido dice que nada cambiará sin el consentimiento de los gibraltareños, que en 1967 y 2002 rechazaron casi por unanimidad la soberanía española o compartida.\n\nFuentes:\n- Ministerio de Asuntos Exteriores de España, Gibraltar: https://exteriores.gob.es/es/PoliticaExterior/Paginas/Gibraltar.aspx\n- Gobierno de Reino Unido, declaración ministerial conjunta sobre Gibraltar (2021): https://www.gov.uk/government/news/joint-ministerial-statement-on-a-treaty-between-the-uk-and-eu-in-respect-of-gibraltar\n- Gobierno de Gibraltar, Political development: https://www.gibraltar.gov.gi/new/political-development\n- Wikipedia, Capture of Gibraltar (1704): https://en.wikipedia.org/wiki/Capture_of_Gibraltar\n- Wikipedia, 2002 Gibraltar sovereignty referendum: https://en.wikipedia.org/wiki/2002_Gibraltar_sovereignty_referendum\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #gibraltar #españa #reinounido\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Gibraltar",
+            "España",
+            "Reino Unido",
+            "Tratado de Utrecht"
+          ]
+        }
+      }
+    },
+    {
+      "id": "25_beagle",
+      "fecha": "2026-12-09",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/25_beagle.mp4",
+        "portada": "portadas/25_beagle_portada.png"
+      },
+      "version": "03ba0695e9cc39ab",
+      "comentario_fijado": "¿Conocías el conflicto del Beagle: sí o no?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué Argentina y Chile casi van a la guerra 🇦🇷🇨🇱🤯 Islas del Beagle",
+          "texto": "En 1977 un arbitraje dio a Chile las islas Picton, Lennox y Nueva, y Argentina lo declaró nulo. El 22 de diciembre de 1978 la flota argentina dio la vuelta y Juan Pablo II anunció un mediador. En 1984 llegó el Tratado de Paz y Amistad, firmado en el Vaticano, tras una consulta en la que casi el 83 % de los votantes argentinos dijo sí.\n\nFuentes:\n- Wikipedia, 1977 Beagle Channel arbitration: https://en.wikipedia.org/wiki/1977_Beagle_Channel_arbitration\n- Memoria Chilena, Conflicto del Beagle: https://www.memoriachilena.gob.cl/602/w3-article-92401.html\n- Vatican.va, carta de Benedicto XVI por los 25 años del tratado (2008): https://www.vatican.va/content/benedict-xvi/en/letters/2008/documents/hf_ben-xvi_let_20081129_argentina.html\n- ONU, Tratado de Paz y Amistad entre Argentina y Chile (UNTS vol. 1399): https://treaties.un.org/doc/Publication/UNTS/Volume%201399/volume-1399-I-23392-Other.pdf\n- BioBioChile, A 40 años del conflicto del Beagle (2018): https://www.biobiochile.cl/noticias/nacional/chile/2018/12/21/a-40-anos-del-conflicto-del-beagle-el-dia-que-chile-estuvo-a-minutos-de-una-guerra-con-argentina.shtml\n- Wikipedia, 1984 Argentine Beagle conflict dispute resolution referendum: https://en.wikipedia.org/wiki/1984_Argentine_Beagle_conflict_dispute_resolution_referendum\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #argentina #chile #beagle\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Argentina",
+            "Chile",
+            "canal Beagle",
+            "Juan Pablo II"
+          ]
+        }
+      }
+    },
+    {
+      "id": "27_tiwintza",
+      "fecha": "2026-12-11",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/27_tiwintza.mp4",
+        "portada": "portadas/27_tiwintza_portada.png"
+      },
+      "version": "c01c35b5c6c10251",
+      "comentario_fijado": "¿Habías oído hablar de Tiwintza: sí o no?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué Ecuador tiene un trozo dentro de Perú 🇪🇨🇵🇪🤯 Tiwintza",
+          "texto": "Perú y Ecuador fueron a la guerra en 1941; el Protocolo de Río (1942) trazó la frontera, pero quedaron 78 km sin marcar en la cordillera del Cóndor. Tras la guerra del Cenepa (1995), el Acta de Brasilia (1998) cerró la disputa: Ecuador aceptó la frontera y recibió en Tiwintza un kilómetro cuadrado en propiedad privada, sin soberanía.\n\nFuentes:\n- Congreso de la República del Perú, Relaciones Perú-Ecuador: https://www.congreso.gob.pe/Docs/DGP/DIDP/files/nir_7_relaciones_peru-ecuador.pdf\n- El Comercio (Ecuador), De Río de Janeiro a Brasilia, el camino a la paz: https://www.elcomercio.com/tendencias/rio-janeiro-brasilia-camino-paz\n- FUHEM, Ecuador-Perú: acuerdos para una paz definitiva: https://www.fuhem.es/papeles_articulo/ecuador-peru-acuerdos-para-una-paz-definitiva\n- Wikipedia, Rio Protocol: https://en.wikipedia.org/wiki/Rio_Protocol\n- Wikipedia, Cenepa War: https://en.wikipedia.org/wiki/Cenepa_War\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #perú #ecuador #fronteras\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Perú",
+            "Ecuador",
+            "Tiwintza",
+            "fronteras"
+          ]
+        }
+      }
+    },
+    {
+      "id": "26_madrid_capital",
+      "fecha": "2026-12-10",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/26_madrid_capital.mp4",
+        "portada": "portadas/26_madrid_capital_portada.png"
+      },
+      "version": "bc28ca925eec914f",
+      "comentario_fijado": "¿Mejor capital: Madrid o Valladolid?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué Madrid es la capital de España 🇪🇸🤯",
+          "texto": "En 1561 Felipe II trasladó la corte de Toledo a Madrid, una villa de entre 15.000 y 20.000 habitantes. Se habla de su posición central, del agua de la sierra y de alejarse del poder de Toledo, pero no hubo decreto. Entre 1601 y 1606 la corte estuvo en Valladolid, con Felipe III.\n\nFuentes:\n- IFEMA, ¿Por qué Madrid es la capital de España?: https://www.ifema.es/visita-madrid/historia/por-que-madrid-capital-espana\n- Ayuntamiento de Madrid, guía «Madrid de los Austrias»: https://sede.madrid.es/UnidadesDescentralizadas/EducacionyJuventud/ActividadesEducativasComplementarias/MadridUnLibroAbierto/BibliotecaDigital/ficheros/H14MadridDeLosAustrias.pdf\n- Ayuntamiento de Madrid, Ley de Capitalidad: https://agenciatributaria.madrid.es/UnidadWeb/UGNormativas/NormativaNoMunicipal/LEY_DE_CAPITALIDAD.pdf\n- Universidad de Valladolid (IUU), Valladolid, Royal Sites: https://iuu.uva.es/publications/dossier-ciudades/valladolid-royal-sites/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #madrid #españa #curiosidades\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Madrid",
+            "Felipe II",
+            "Valladolid",
+            "capital de España"
+          ]
+        }
+      }
+    },
+    {
+      "id": "23_mexico_mitad",
+      "fecha": "2026-12-07",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/23_mexico_mitad.mp4",
+        "portada": "portadas/23_mexico_mitad_portada.png"
+      },
+      "version": "7c0754d77653e255",
+      "comentario_fijado": "¿Qué te sorprende más: California o Utah?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué México perdió la mitad de su territorio 🇲🇽🇺🇸🤯",
+          "texto": "En 1848, el Tratado de Guadalupe Hidalgo puso fin a la guerra entre México y Estados Unidos. Según el Archivo Nacional de EE. UU., México cedió el 55 % de su territorio: hoy son California, Nevada, Utah, Nuevo México, casi toda Arizona y gran parte de Colorado. A cambio recibió 15 millones de dólares.\n\nFuentes:\n- Archivo Nacional de EE. UU. (National Archives), Treaty of Guadalupe Hidalgo: https://www.archives.gov/milestone-documents/treaty-of-guadalupe-hidalgo\n- Office of the Historian (Departamento de Estado de EE. UU.), Texas Annexation: https://history.state.gov/milestones/1830-1860/texas-annexation\n- National Park Service, texto del Tratado de Guadalupe Hidalgo (art. XII): https://www.nps.gov/cham/learn/historyculture/guadalupehidalgo.htm\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #méxico #estadosunidos #curiosidades\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "México",
+            "Estados Unidos",
+            "Guadalupe Hidalgo",
+            "curiosidades"
+          ]
+        }
+      }
+    },
+    {
+      "id": "28_chiapas_mexico",
+      "fecha": "2026-12-14",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/28_chiapas_mexico.mp4",
+        "portada": "portadas/28_chiapas_mexico_portada.png"
+      },
+      "version": "58a7a0305f99dd03",
+      "comentario_fijado": "¿Qué te sorprendió más: la votación o el Soconusco?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué Chiapas es de México y no de Guatemala 🇲🇽🇬🇹🤯",
+          "texto": "Durante la Colonia, Chiapas dependía de Guatemala. En 1824 se votó contando habitantes: 96.829 por México y 60.400 por Centroamérica. El Soconusco se unió a Centroamérica, México lo ocupó en 1842 y en el tratado de límites de 1882 Guatemala renunció «para siempre» a Chiapas y al Soconusco.\n\nFuentes:\n- INEHRM (Gobierno de México), «Ni de aquí ni de allá»: anexión de Chiapas 1821-1824: https://inehrm.gob.mx/work/recursos/ExpedientesDigitales/DOCS_085/nideaqui_nidealla_anexion_separacion_de_chiapas_al_naciente_estado_mexicano_1821_1824.pdf\n- Revista de la Universidad de México (UNAM), La federación de Chiapas a México: https://mia.revistadelauniversidad.mx/downloads/fed5d603-b863-4774-ac73-a8d5f888cda6/rum-DIC.1980-art%c3%adculos-la-federacion-de-chiapas-a-mexico.pdf\n- Pueblos y Fronteras (UNAM), el Soconusco de 1824 a 1842: https://www.pueblosyfronteras.unam.mx/index.php/index.php/pyf/article/download/500/991\n- ONU, Tratado de límites México-Guatemala de 1882: https://un.org/depts/los/LEGISLATIONANDTREATIES/PDFFILES/TREATIES/MEX-GTM1882DB.PDF\n- Office of the Historian (EE. UU.), FRUS 1875, doc. 114: https://history.state.gov/historicaldocuments/frus1875v01/d114\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #méxico #guatemala #chiapas\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "México",
+            "Guatemala",
+            "Chiapas",
+            "Soconusco"
+          ]
+        }
+      }
+    },
+    {
+      "id": "29_petilla_aragon",
+      "fecha": "2026-12-15",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/29_petilla_aragon.mp4",
+        "portada": "portadas/29_petilla_aragon_portada.png"
+      },
+      "version": "d6271decf4169242",
+      "comentario_fijado": "¿Petilla, mejor en Navarra o en Aragón?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué un pueblo de Navarra está rodeado por Aragón 🇪🇸🤯 Petilla",
+          "texto": "Petilla de Aragón es un municipio de Navarra rodeado por la provincia de Zaragoza. En 1209 el rey Pedro II de Aragón pidió un préstamo a Sancho VII de Navarra y dejó varios castillos como garantía, entre ellos el de Petilla; como nunca devolvió el préstamo entero, Navarra se quedó con él. Allí nació Santiago Ramón y Cajal.\n\nFuentes:\n- Ayuntamiento de Petilla de Aragón, Conócenos: https://www.petilladearagon.org/conocenos/\n- Gran Enciclopedia de Navarra, Petilla de Aragón: http://www.enciclopedianavarra.com/?page_id=16673\n- Begoña Pro Uriarte, revista Historia (Dialnet): https://dialnet.unirioja.es/descarga/articulo/8276685.pdf\n- Trendencias, el pueblo navarro dentro de otra comunidad: https://www.trendencias.com/viajes/pueblo-encanto-navarra-que-esta-dentro-otra-comunidad-autonoma-culpa-deuda-medieval\n- Aragón Digital, el pueblo de Zaragoza que pertenece a Navarra: https://www.aragondigital.es/articulo/sociedad/zaragoza-es-aragon-pueblo-28-habitantes-que-pertenece-navarra/20250423103042918654.html\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #navarra #aragón #españa\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Navarra",
+            "Aragón",
+            "Petilla de Aragón",
+            "enclaves"
+          ]
+        }
+      }
+    },
+    {
+      "id": "30_tacna_arica",
+      "fecha": "2026-12-16",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/30_tacna_arica.mp4",
+        "portada": "portadas/30_tacna_arica_portada.png"
+      },
+      "version": "969abb39b455e76c",
+      "comentario_fijado": "¿Conocías el muelle peruano de Arica: sí o no?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué Arica es chilena y Tacna peruana 🇨🇱🇵🇪🤯 Chile vs Perú",
+          "texto": "El Tratado de Ancón (1883) dejó Tacna y Arica en manos de Chile durante diez años, tras los cuales un plebiscito decidiría su dueño. Ese plebiscito nunca se celebró por falta de acuerdo, y el Tratado de Lima de 1929 las repartió: Tacna para Perú y Arica para Chile, que además debía construir en Arica un muelle al servicio de Perú.\n\nFuentes:\n- Office of the Historian (EE. UU.), laudo arbitral de 1925 con el art. 3 del Tratado de Ancón: https://history.state.gov/historicaldocuments/frus1925v01/d204\n- Memoria Chilena, Tacna y Arica: https://www.memoriachilena.gob.cl/602/w3-article-96351.html\n- Texto del Tratado de Lima de 1929 (Equipo Nizkor): https://derechos.org/nizkor/peru/doc/tratadolima.html\n- SUNAT, informe 061-2025 sobre el malecón de Arica: https://www.sunat.gob.pe/legislacion/oficiosAd/2025/2025-INF-061-340000.pdf\n- Energiminas, ampliación del muelle peruano en Arica (abril de 2026): https://energiminas.com/2026/04/21/impulsan-ampliacion-de-almacenaje-del-muelle-peruano-en-arica/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #perú #chile #tacna\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Perú",
+            "Chile",
+            "Tacna",
+            "Arica"
+          ]
+        }
+      }
+    },
+    {
+      "id": "31_guinea_espanol",
+      "fecha": "2026-12-17",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/31_guinea_espanol.mp4",
+        "portada": "portadas/31_guinea_espanol_portada.png"
+      },
+      "version": "991034f1b8f31bde",
+      "comentario_fijado": "¿Sabías que en Guinea Ecuatorial se habla español: sí o no?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué en Guinea Ecuatorial se habla español 🇬🇶🇪🇸🤯",
+          "texto": "Guinea Ecuatorial es el único país africano independiente con el español como lengua oficial. En 1777-1778, los tratados de San Ildefonso y El Pardo entre España y Portugal incluyeron la cesión de Fernando Poo (Bioko) y Annobón a España, dentro de un reparto que también tocó Sudamérica: España devolvió la isla de Santa Catarina y se quedó con Colonia del Sacramento. Fue colonia española hasta 1968.\n\nFuentes:\n- Instituto Cervantes, El español en el mundo, Anuario 2024: https://cvc.cervantes.es/LENGUA/anuario/anuario_24/el_espanol_en_el_mundo_anuario_instituto_cervantes_2024.pdf\n- Ministerio de Asuntos Exteriores de España, ficha país de Guinea Ecuatorial: https://www.exteriores.gob.es/documents/fichaspais/guineaecuatorial_ficha%20pais.pdf\n- Juan B. Vilar (Universidad de Murcia), España en Guinea Ecuatorial: https://digitum.um.es/digitum/bitstream/10201/22006/1/03%20Espana%20en%20Guinea%20Ecuatorial.pdf\n- Wikipedia, Treaty of El Pardo (1778): https://en.wikipedia.org/wiki/Treaty_of_El_Pardo_(1778)\n- Wikipedia, First Treaty of San Ildefonso: https://en.wikipedia.org/wiki/First_Treaty_of_San_Ildefonso\n- Wikipedia, Equatorial Guinea: https://en.wikipedia.org/wiki/Equatorial_Guinea\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #guineaecuatorial #español #áfrica\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Guinea Ecuatorial",
+            "español",
+            "Portugal",
+            "Tratado de El Pardo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "32_san_andres",
+      "fecha": "2026-12-18",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/32_san_andres.mp4",
+        "portada": "portadas/32_san_andres_portada.png"
+      },
+      "version": "fed24a45b6492ce2",
+      "comentario_fijado": "¿Has estado en San Andrés: sí o no?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué San Andrés es de Colombia 🇨🇴🇳🇮🤯 Colombia vs Nicaragua",
+          "texto": "Según la Corte Internacional de Justicia, San Andrés está a unas 105 millas náuticas de Nicaragua y a unas 380 de Colombia. El tratado de 1928 reconoció las islas como colombianas; Nicaragua lo declaró nulo en 1980, pero la Corte lo consideró válido en 2007. En 2012 la Corte dio a Nicaragua una amplia zona marítima, y Colombia rechazó esa parte del fallo.\n\nFuentes:\n- Corte Internacional de Justicia, sentencia de 2012 (Nicaragua c. Colombia): https://api.icj-cij.org/sites/default/files/case-related/124/124-20121119-JUD-01-00-EN.pdf\n- Corte Internacional de Justicia, excepciones preliminares (2007): https://icj-cij.org/node/101775\n- Corte Internacional de Justicia, resumen de la sentencia de 2012: https://icj-cij.org/node/103952\n- Wikipedia, Esguerra-Bárcenas Treaty: https://en.wikipedia.org/wiki/Esguerra-B%C3%A1rcenas_Treaty\n- Vanguardia, «Colombia rechazó el fallo de La Haya» (20/11/2012): https://www.vanguardia.com/mundo/2012/11/20/colombia-rechazo-el-fallo-de-la-haya/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #colombia #nicaragua #sanandrés\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Colombia",
+            "Nicaragua",
+            "San Andrés",
+            "La Haya"
+          ]
+        }
+      }
+    },
+    {
+      "id": "33_clipperton",
+      "fecha": "2026-12-21",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/33_clipperton.mp4",
+        "portada": "portadas/33_clipperton_portada.png"
+      },
+      "version": "f090d9da435c9c48",
+      "comentario_fijado": "¿Debería ser de México o de Francia?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué una isla frente a México es francesa 🇲🇽🇫🇷🤯 Clipperton",
+          "texto": "Clipperton es un atolón deshabitado a más de 1.000 km de la costa de México, y es de Francia. Francia la declaró suya en 1858 y México desembarcó soldados en 1897; el rey de Italia, como árbitro, dio la razón a Francia en 1931 porque en 1858 la isla no era de nadie. México la quitó de su Constitución en 1934.\n\nFuentes:\n- Wikipedia, Clipperton Island: https://en.wikipedia.org/wiki/Clipperton_Island\n- Laudo arbitral de 1931 (ZaöRV, 1933): https://www2.zaoerv.de/03_1933/3_1933_2_b_1_5_1.pdf\n- SCJN, reformas del artículo 42 de la Constitución: https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2017-03/CPEUM-042.pdf\n- México Desconocido, Clipperton: https://www.mexicodesconocido.com.mx/clipperton.html\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #méxico #francia #clipperton\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "México",
+            "Francia",
+            "Clipperton",
+            "isla de la Pasión"
+          ]
+        }
+      }
+    },
+    {
+      "id": "34_menorca_britanica",
+      "fecha": "2026-12-22",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/34_menorca_britanica.mp4",
+        "portada": "portadas/34_menorca_britanica_portada.png"
+      },
+      "version": "c40071f6434c0ebf",
+      "comentario_fijado": "¿Con cuál te quedas: Menorca o Mallorca?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué Menorca fue británica 🇪🇸🇬🇧🤯 España vs Reino Unido",
+          "texto": "Entre 1708 y 1802 Menorca cambió de bandera seis veces: británica, francesa, británica, española, británica y, con el Tratado de Amiens, española para siempre. En Utrecht se cedió a Gran Bretaña igual que Gibraltar. De aquellos años quedan la capital en Maó, la ginebra y palabras como «boínder».\n\nFuentes:\n- Wikipedia, Capture of Minorca (1708): https://en.wikipedia.org/wiki/Capture_of_Minorca_(1708)\n- Tratado de París de 1763 (Avalon Project, Yale): https://avalon.law.yale.edu/18th_century/paris763.asp\n- Wikipedia, Invasion of Minorca (1781): https://en.wikipedia.org/wiki/Invasion_of_Minorca_(1781)\n- Wikipedia, Treaty of Amiens: https://en.wikipedia.org/wiki/Treaty_of_Amiens\n- Gran Enciclopèdia Catalana, Ciutadella: https://www.enciclopedia.cat/gran-enciclopedia-catalana/ciutadella-1\n- Ministerio de Agricultura, Gin de Mahón: https://www.mapa.gob.es/images/es/gin_de_mahon_2018_04_09_tcm30-635416.pdf\n- Wikipedia, Menorcan: https://en.wikipedia.org/wiki/Menorcan\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #menorca #españa #baleares\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Menorca",
+            "España",
+            "Reino Unido",
+            "Tratado de Utrecht"
+          ]
+        }
+      }
+    },
+    {
+      "id": "35_leticia_trapecio",
+      "fecha": "2026-12-23",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/35_leticia_trapecio.mp4",
+        "portada": "portadas/35_leticia_trapecio_portada.png"
+      },
+      "version": "27099787019e5585",
+      "comentario_fijado": "¿Has estado en Leticia: sí o no?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué Leticia es colombiana 🇨🇴🇵🇪🤯 Colombia vs Perú",
+          "texto": "El Tratado Salomón-Lozano (1922) dio a Colombia el trapecio amazónico, con Leticia, y otras tierras a Perú. En 1932 un grupo de civiles y militares peruanos tomó Leticia y estalló la guerra; la Sociedad de Naciones administró el pueblo un año y en 1934 los dos países confirmaron el tratado en Río de Janeiro.\n\nFuentes:\n- Tratado de 1922 (Sociedad Geográfica de Colombia): https://sogeocol.edu.co/documentos/trat_col_peru.pdf\n- Universidad del Rosario, El conflicto de Leticia: https://urosario.edu.co/revista-nova-et-vetera/cultura/el-conflicto-de-leticia-un-capitulo-desconocido\n- Office of the Historian (EE. UU.), FRUS 1934: https://history.state.gov/historicaldocuments/frus1934v04/d464\n- Ley 17 de 1935, Protocolo de Río de Janeiro: https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201935/Ley%2017%20de%201935.pdf\n- IEPRI-Universidad Nacional, boletín sobre el río Amazonas: https://iepri.unal.edu.co/fileadmin/user_upload/iepri_content/Boletines_de_prensa/2025/0062_BOLETIN_Rio_Amazonas.pdf\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #colombia #perú #amazonas\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Colombia",
+            "Perú",
+            "Leticia",
+            "trapecio amazónico"
+          ]
+        }
+      }
+    },
+    {
+      "id": "36_filipinas_nombre",
+      "fecha": "2026-12-24",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/36_filipinas_nombre.mp4",
+        "portada": "portadas/36_filipinas_nombre_portada.png"
+      },
+      "version": "05296b588685b7ab",
+      "comentario_fijado": "¿Sabías de dónde venía el nombre: sí o no?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué Filipinas se llama así 🇵🇭🇪🇸🤯 Felipe II",
+          "texto": "En 1543 la expedición de Ruy López de Villalobos llamó «Felipinas» a Leyte y Sámar en honor del príncipe Felipe, que aún no era rey. El nombre pasó a todo el archipiélago, gobernado desde México de 1565 a 1821 y unido a Acapulco por el galeón de Manila. En 1898 España se las vendió a EE. UU. por 20 millones de dólares, pero el nombre se quedó.\n\nFuentes:\n- Wikipedia, Names of the Philippines: https://en.wikipedia.org/wiki/Names_of_the_Philippines\n- NAMRIA (Gobierno de Filipinas), 7.641 islas: https://namria.gov.ph/articles/PrintLoad.php?id=1032\n- Wikipedia, History of the Philippines (1565–1898): https://en.wikipedia.org/wiki/History_of_the_Philippines_(1565%E2%80%931898)\n- The Met, The Manila Galleon Trade (1565–1815): https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815\n- Office of the Historian (EE. UU.), Spanish-American War: https://history.state.gov/milestones/1866-1898/spanish-american-war\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #filipinas #españa #méxico\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Filipinas",
+            "España",
+            "Felipe II",
+            "galeón de Manila"
+          ]
+        }
+      }
+    },
+    {
+      "id": "37_martin_garcia",
+      "fecha": "2026-12-25",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/37_martin_garcia.mp4",
+        "portada": "portadas/37_martin_garcia_portada.png"
+      },
+      "version": "7d6927bf906eff9d",
+      "comentario_fijado": "¿Sabías que existía esta frontera: sí o no?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué Martín García es argentina 🇦🇷🇺🇾🤯 Argentina vs Uruguay",
+          "texto": "Martín García es argentina, pero está a unos 3,5 km de la costa uruguaya y rodeada de aguas de Uruguay. El Tratado del Río de la Plata (1973) la dejó bajo jurisdicción argentina como reserva natural. La isla uruguaya Timoteo Domínguez, de arena, se unió a ella, y según el gobierno uruguayo allí está la única frontera terrestre entre los dos países.\n\nFuentes:\n- Tratado del Río de la Plata (Argentina.gob.ar, Ley 20.645): https://www.argentina.gob.ar/normativa/nacional/67189/texto\n- Presidencia de Uruguay, demarcación Timoteo Domínguez–Martín García: https://www.gub.uy/presidencia/comunicacion/noticias/demarcacion-entre-timoteo-dominguez-martin-garcia-potenciara-desarrollo\n- Diario Uno, la isla rodeada de aguas de Uruguay: https://www.diariouno.com.ar/sociedad/la-isla-que-esta-rodeada-aguas-uruguay-pero-pertenece-argentina-n1596535\n- Wikipedia, Martín García Island: https://en.wikipedia.org/wiki/Mart%C3%ADn_Garc%C3%ADa_Island\n- Wikipedia, Timoteo Domínguez Island: https://en.wikipedia.org/wiki/Timoteo_Dom%C3%ADnguez_Island\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #argentina #uruguay #fronteras\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Argentina",
+            "Uruguay",
+            "Martín García",
+            "Río de la Plata"
+          ]
+        }
+      }
+    },
+    {
+      "id": "38_isla_bermeja",
+      "fecha": "2026-12-28",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/38_isla_bermeja.mp4",
+        "portada": "portadas/38_isla_bermeja_portada.png"
+      },
+      "version": "40e66590988f5e99",
+      "comentario_fijado": "¿Crees que la isla Bermeja existió alguna vez: sí o no?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué nadie encuentra la isla Bermeja 🇲🇽🤯 México vs EE. UU.",
+          "texto": "La isla Bermeja salió en los mapas del golfo de México desde 1539 y, según Guinness, es la isla fantasma más longeva. Con ella, la zona marítima de México llegaba más lejos hacia una zona con petróleo que México y EE. UU. se repartieron por tratado en 2000. En 2009 la UNAM la buscó con un barco y un avión y no encontró ninguna isla; la explicación más aceptada es un error de cartógrafo copiado de mapa en mapa.\n\nFuentes:\n- Guinness World Records, isla fantasma más longeva: https://www.guinnessworldrecords.com/world-records/584684-longest-lived-phantom-island\n- AP vía NBC News: https://www.nbcnews.com/news/amp/wbna31532094\n- AFP vía BanderasNews (2009): https://www.banderasnews.com/0906/nr-claimstogulf.htm\n- UnoTV: https://www.unotv.com/internacional/isla-bermeja-el-misterio-del-territorio-que-significaria-cuantiosos-yacimientos-de-petroleo-para-mexico/\n- Mexico News Daily: https://mexiconewsdaily.com/politics/vanished-isle-in-gulf-of-mexico/\n- Tratado México–EE. UU. de 2000, Senado de EE. UU. (govinfo): https://www.govinfo.gov/content/pkg/CDOC-106tdoc39/html/CDOC-106tdoc39.htm\n- Wikipedia, Bermeja: https://en.wikipedia.org/wiki/Bermeja\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #méxico #islabermeja #misterio\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "México",
+            "isla Bermeja",
+            "golfo de México",
+            "isla fantasma"
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_perpinan_rosellon",
+      "fecha": "2026-12-29",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/39_perpinan_rosellon.mp4",
+        "portada": "portadas/39_perpinan_rosellon_portada.png"
+      },
+      "version": "09e98f8849c153f9",
+      "comentario_fijado": "¿Perpiñán te parece más catalana o más francesa?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué Perpiñán es francesa 🇪🇸🇫🇷🤯 España vs Francia",
+          "texto": "Perpiñán y el Rosellón fueron parte de Cataluña hasta el Tratado de los Pirineos de 1659, que los cedió a Francia tras la sublevación catalana de 1640. No se consultó a las Cortes catalanas, y desde 1700 los documentos oficiales debían escribirse en francés. Hoy, según una encuesta de la Oficina Pública de la Lengua Catalana, un 15 % de la región sabe hablar catalán.\n\nFuentes:\n- Gran Enciclopèdia Catalana, Tractat dels Pirineus: https://www.enciclopedia.cat/gran-enciclopedia-catalana/tractat-dels-pirineus\n- Enciclopèdia.cat, L'aixecament del Principat i la pèrdua: https://www.enciclopedia.cat/historia.-politica-societat-i-cultura-dels-paisos-catalans/laixecament-del-principat-i-la-perdua\n- IGN, Fronteras de los Pirineos: https://www.ign.es/resources/acercaDe/libDigPub/FronterasPirineosbaja.pdf\n- Université Laval (CEFAN), edicto de 1700: https://axl.cefan.ulaval.ca/francophonie/Decret-interdiction-catalan1700.htm\n- Ara, encuesta sobre el catalán en Cataluña Norte (2026): https://es.ara.cat/lengua/15-norcatalanes-hablar-catalan-pesar-amplio-apoyo-protegerlo_1_5899679.html\n- Wikipedia, Roussillon: https://en.wikipedia.org/wiki/Roussillon\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #españa #francia #cataluña #perpiñán\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "España",
+            "Francia",
+            "Perpiñán",
+            "Rosellón",
+            "Tratado de los Pirineos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "40_presidente_hayes",
+      "fecha": "2026-12-30",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/40_presidente_hayes.mp4",
+        "portada": "portadas/40_presidente_hayes_portada.png"
+      },
+      "version": "7318fe788dbf2a46",
+      "comentario_fijado": "¿Sabías de dónde venía el nombre de Villa Hayes: sí o no?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué Paraguay tiene un Presidente Hayes 🇵🇾🇦🇷🤯 Paraguay vs Argentina",
+          "texto": "Tras la Guerra de la Triple Alianza, Argentina y Paraguay se disputaban el Chaco entre los ríos Pilcomayo y Verde, y en 1876 acordaron que decidiera el presidente de EE. UU. En 1878 Rutherford B. Hayes dio la razón a Paraguay; Argentina lo acató y conservó el sur del Pilcomayo, hoy Formosa. En su honor, Paraguay rebautizó Villa Occidental como Villa Hayes.\n\nFuentes:\n- Office of the Historian, FRUS 1878 (texto del laudo): https://history.state.gov/historicaldocuments/frus1878/d412\n- ABC Color, Laudo Hayes a 140 años: https://www.abc.com.py/edicion-impresa/politica/laudo-hayes-a-140-anos-de-la-proeza-juridica-1758558.html\n- La Nación (Paraguay), 2025: https://www.lanacion.com.py/gran-diario-domingo/2025/11/16/el-historico-arbitraje-que-definio-la-soberania-sobre-la-villa-occidental/\n- La Nación (Paraguay), 2021: https://www.lanacion.com.py/politica/2021/11/15/conmemoran-143-aniversario-del-laudo-hayes/\n- Wikipedia, Tratado Machaín–Irigoyen: https://en.wikipedia.org/wiki/Macha%C3%ADn-Irigoyen_Treaty\n- Wikipedia, Villa Hayes: https://en.wikipedia.org/wiki/Villa_Hayes\n- Wikipedia, Presidente Hayes Department: https://en.wikipedia.org/wiki/Presidente_Hayes_Department\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #paraguay #argentina #chaco\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Paraguay",
+            "Argentina",
+            "Villa Hayes",
+            "laudo Hayes",
+            "Chaco"
+          ]
+        }
+      }
+    },
+    {
+      "id": "41_florida_espanola",
+      "fecha": "2026-12-31",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/41_florida_espanola.mp4",
+        "portada": "portadas/41_florida_espanola_portada.png"
+      },
+      "version": "333eff82179987c5",
+      "comentario_fijado": "¿Sabías que Florida fue española más de dos siglos: sí o no?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué Florida dejó de ser española 🇪🇸🇺🇸🤯 España vs EE. UU.",
+          "texto": "Ponce de León la llamó La Florida en 1513 y España fundó San Agustín en 1565. La cambió a Gran Bretaña por La Habana en 1763 y la recuperó veinte años después. En 1819, por el Tratado Adams-Onís, la cedió a EE. UU.: según la Oficina del Historiador del Departamento de Estado, España no recibió compensación; EE. UU. asumió las reclamaciones de sus ciudadanos y renunció a Texas.\n\nFuentes:\n- Florida Department of State: https://dos.fl.gov/florida-facts/florida-history/a-brief-history/european-exploration-and-colonization/\n- University of South Florida, FCIT: https://fcit.usf.edu/project/1513/\n- National Park Service, St. Augustine: https://www.nps.gov/places/st-augustine-town-plan-historic-district-st-augustine-florida.htm\n- National Park Service, The British Period: https://www.nps.gov/casa/learn/historyculture/the-british-period.htm\n- Office of the Historian, Acquisition of Florida: https://history.state.gov/milestones/1801-1829/florida\n- Fordham University, Tratado de 1819: https://sourcebooks.web.fordham.edu/mod/1819florida.asp\n- American Battlefield Trust: https://www.battlefields.org/learn/articles/acquisition-florida\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #florida #españa #estadosunidos\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "Florida",
+            "España",
+            "Estados Unidos",
+            "Tratado Adams-Onís",
+            "San Agustín"
+          ]
+        }
+      }
+    },
+    {
+      "id": "42_yucatan_pais",
+      "fecha": "2027-01-01",
+      "hora": "16:00",
+      "zona": "Europe/Madrid",
+      "estado_inicial": "pendiente_revision_humana",
+      "archivos": {
+        "con_musica": "videos/42_yucatan_pais.mp4",
+        "portada": "portadas/42_yucatan_pais_portada.png"
+      },
+      "version": "8984ea9b16c338fc",
+      "comentario_fijado": "¿Sabías que Yucatán fue república: sí o no?",
+      "plataformas": {
+        "youtube": {
+          "titulo": "Por qué Yucatán se separó de México 🇲🇽🤯 República de Yucatán",
+          "texto": "En 1841 Yucatán, que abarcaba los actuales Yucatán, Campeche y Quintana Roo, proclamó su independencia contra el centralismo. En plena Guerra de Castas ofreció su soberanía a EE. UU., Gran Bretaña y España, y nadie la aceptó. México le dio dinero y armas a cambio de volver, y el 17 de agosto de 1848 se reincorporó.\n\nFuentes:\n- Douglas W. Richmond, UNAM-IIH (1992): https://historicas.unam.mx/publicaciones/publicadigital/libros/276-01/276-01-05-15-yucatan.pdf\n- Mensaje de J. K. Polk, 29/4/1848 (American Presidency Project): https://presidency.ucsb.edu/node/201563\n- Ley del Escudo, la Bandera y el Himno de Yucatán (Justia): https://mexico.justia.com/estatales/yucatan/leyes/ley-del-escudo-la-bandera-y-el-himno-del-estado-de-yucatan/\n- México Desconocido, República de Yucatán: https://www.mexicodesconocido.com.mx/republica-de-yucatan.html\n- Wikipedia, Republic of Yucatán: https://en.wikipedia.org/wiki/Republic_of_Yucat%C3%A1n\n- Wikipedia, Caste War of Yucatán: https://en.wikipedia.org/wiki/Caste_War_of_Yucat%C3%A1n\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #méxico #yucatán #campeche\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
+          "tags": [
+            "geografía",
+            "historia",
+            "mapas",
+            "México",
+            "Yucatán",
+            "República de Yucatán",
+            "Guerra de Castas"
+          ]
+        }
+      }
     }
-   }
-  },
-  {
-   "id": "03_isla_faisanes",
-   "fecha": "2026-11-17",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/03_isla_faisanes.mp4",
-    "portada": "portadas/03_isla_faisanes_portada.png"
-   },
-   "version": "7b13d63b43a09802",
-   "comentario_fijado": "¿Conoces algún otro lugar que cambie de país?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "La isla que cambia de país cada 6 meses 🇪🇸🇫🇷",
-     "texto": "La isla de los Faisanes, en el río Bidasoa entre Irún y Hendaya, mide menos de una hectárea. Allí se firmó el Tratado de los Pirineos (1659); el Tratado de Bayona (1856) la convirtió en condominio y desde 1901 es española de febrero a julio y francesa de agosto a enero.\n\nFuentes:\n- Idealista: https://www.idealista.com/news/node/843905\n- Público: https://www.publico.es/internacional/espana-traspasa-francia-jurisdiccion-isla-faisanes-cada-seis-meses.html\n- Vozpópuli: https://www.vozpopuli.com/internacional/esta-isla-pertenece-medio-ano-espana-medio-ano-francia-sg.html\n- iAgua: https://www.iagua.es/blogs/laura-f-zarza/isla-faisanes-espana-y-francia-mitad-agua/\n- Expreso: https://www.expreso.ec/actualidad/islote-espana-francia-seis-meses-79101.html\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #españa #francia #isladelosfaisanes\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "España",
-      "Francia",
-      "Isla de los Faisanes",
-      "curiosidades"
-     ]
-    }
-   }
-  },
-  {
-   "id": "04_brasil_portugues",
-   "fecha": "2026-11-18",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/04_brasil_portugues.mp4",
-    "portada": "portadas/04_brasil_portugues_portada.png"
-   },
-   "version": "2c40351e6140fb21",
-   "comentario_fijado": "¿Sabías de dónde venía el portugués de Brasil?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué Brasil habla portugués 🇧🇷🇵🇹",
-     "texto": "En 1494, Castilla y Portugal firmaron el Tratado de Tordesillas: un meridiano a 370 leguas al oeste de Cabo Verde (unos 46° 37' oeste) separaba lo castellano de lo portugués. La costa de Brasil quedaba al este, y en 1500 Cabral la reclamó para Portugal.\n\nFuentes:\n- Memoria Chilena: https://www.memoriachilena.gob.cl/602/w3-article-98037.html\n- World History Encyclopedia: https://www.worldhistory.org/audioplayer/es/1-19935/\n- BBC Mundo (24horas): https://www.24horas.cl/internacional/noticias-bbc/el-dia-hace-529-anos-que-portugal-y-espana-nuevo-mundo\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #brasil #portugal #tordesillas\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Brasil",
-      "Portugal",
-      "Tordesillas",
-      "curiosidades"
-     ]
-    }
-   }
-  },
-  {
-   "id": "05_rusia_husos",
-   "fecha": "2026-11-19",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/05_rusia_husos.mp4",
-    "portada": "portadas/05_rusia_husos_portada.png"
-   },
-   "version": "9abe66e3caaab8d4",
-   "comentario_fijado": "¿Te imaginas diez horas de diferencia dentro del mismo país?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "El país con 11 husos horarios 🇷🇺⏰",
-     "texto": "Rusia usa 11 husos horarios, de UTC+2 en Kaliningrado a UTC+12 en Kamchatka: cuando en Moscú son las 12:00, en Kamchatka son las 21:00. Entre 2010 y 2014 tuvo nueve; una ley de 2014 recuperó las once y fijó que no se cambia la hora en verano.\n\nFuentes:\n- Tonkosti (en ruso): https://tonkosti.ru/%D0%96%D1%83%D1%80%D0%BD%D0%B0%D0%BB/%D0%9F%D0%BE%D1%87%D0%B5%D0%BC%D1%83_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F_%D0%B8%D0%BC%D0%B5%D0%B5%D1%82_11_%D1%87%D0%B0%D1%81%D0%BE%D0%B2%D1%8B%D1%85_%D0%BF%D0%BE%D1%8F%D1%81%D0%BE%D0%B2\n- The Globalist: https://www.theglobalist.com/?p=57897\n- Dados Mundiais: https://www.dadosmundiais.com/europa/russia/fusos-horarios.php\n- NewsX: https://www.newsx.com/world/this-is-the-only-european-country-which-has-11-time-zones-123461\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #mapas #rusia #husoshorarios #récords #curiosidades\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "mapas",
-      "Rusia",
-      "husos horarios",
-      "récords",
-      "curiosidades"
-     ]
-    }
-   }
-  },
-  {
-   "id": "06_canarias_hora",
-   "fecha": "2026-11-20",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/06_canarias_hora.mp4",
-    "portada": "portadas/06_canarias_hora_portada.png"
-   },
-   "version": "94ed23cc108988a8",
-   "comentario_fijado": "¿Tú cambiarías la hora de la Península o la dejarías así?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué en Canarias es una hora menos 🇪🇸🕐",
-     "texto": "El real decreto de 1900 puso la hora de Greenwich en la Península y Baleares, pero se olvidó de Canarias. Las islas siguieron con su hora solar hasta 1922, cuando otro decreto las puso una hora por detrás. En 1940 la Península adelantó a la hora de Europa central y Canarias también adelantó la suya, así que la diferencia se mantuvo.\n\nFuentes:\n- Universidad de Las Palmas de Gran Canaria: «Una hora menos en Canarias»: https://mdc.ulpgc.es/files/original/3e56caa413d49fb92d77af4146962383e020b9d7.pdf\n- Vozpópuli: https://www.vozpopuli.com/espana/canarias/el-decreto-olvidado-que-regalo-una-hora-menos-a-canarias.html\n- Wikipedia: Time in Spain: https://en.wikipedia.org/wiki/Time_in_Spain\n- Euronews: https://es.euronews.com/2026/03/27/bulo-huso-horario-nazi-espana-roba-sueno-alinea-europa\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #canarias #españa #horario\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Canarias",
-      "España",
-      "horario",
-      "curiosidades"
-     ]
-    }
-   }
-  },
-  {
-   "id": "07_baarle_enclaves",
-   "fecha": "2026-11-21",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/07_baarle_enclaves.mp4",
-    "portada": "portadas/07_baarle_enclaves_portada.png"
-   },
-   "version": "2699d978839b469f",
-   "comentario_fijado": "¿Vivirías en una casa con una frontera en medio?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "La frontera que pasa por dentro de las casas 🇧🇪🇳🇱",
-     "texto": "Baarle son dos municipios mezclados: Baarle-Hertog (Bélgica) y Baarle-Nassau (Países Bajos). Bélgica tiene allí 22 enclaves dentro de Países Bajos, y dentro de ellos hay 7 enclaves neerlandeses. La frontera no quedó fijada del todo hasta 1995, y en las casas partidas el país lo decide la puerta principal.\n\nFuentes:\n- Swissinfo: https://www.swissinfo.ch/spa/c%c3%b3mo-gestionar-una-pandemia-en-baarle-el-pueblo-de-las-mil-fronteras/46583500\n- La Opinión (BBC): https://laopinion.com/?p=1974114\n- Touring (en neerlandés): https://www.touring.be/nl/node/4453\n- Dutch Genealogy: https://www.dutchgenealogy.nl/the-bizarre-borders-of-baarle/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #mapas #bélgica #paísesbajos #baarle #fronteras\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "mapas",
-      "Bélgica",
-      "Países Bajos",
-      "Baarle",
-      "fronteras",
-      "curiosidades"
-     ]
-    }
-   }
-  },
-  {
-   "id": "08_uruguay_tapon",
-   "fecha": "2026-11-22",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/08_uruguay_tapon.mp4",
-    "portada": "portadas/08_uruguay_tapon_portada.png"
-   },
-   "version": "e3127039b9a0f5a7",
-   "comentario_fijado": "¿Conocías el origen de Uruguay?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué existe Uruguay 🇺🇾",
-     "texto": "Las Provincias Unidas del Río de la Plata y el Imperio del Brasil se disputaron la Banda Oriental en la Guerra del Brasil (1825-1828). Con la mediación británica de John Ponsonby, el 27 de agosto de 1828 firmaron la Convención Preliminar de Paz, que creó un Estado independiente. Muchos lo describen como estado tapón; otros historiadores subrayan que ya existía un fuerte deseo de independencia.\n\nFuentes:\n- La Nación: https://www.lanacion.com.ar/opinion/la-larga-gestacion-del-uruguay-independiente-nid02092024/\n- Contenidos educativos (Uruguay): Lord Ponsonby: https://contenidoseducativosdigitales.edu.uy/files/058-lord-ponsonby.pdf\n- Ana Frega, Estudos Ibero-Americanos: https://www.redalyc.org/pdf/1346/134612638003.pdf\n- El Observador: https://www.elobservador.com.uy/nota/los-ingleses-y-la-independencia-oriental-201767500/amp\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #uruguay #argentina #brasil\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Uruguay",
-      "Argentina",
-      "Brasil",
-      "curiosidades"
-     ]
-    }
-   }
-  },
-  {
-   "id": "09_trevino",
-   "fecha": "2026-11-23",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/09_trevino.mp4",
-    "portada": "portadas/09_trevino_portada.png"
-   },
-   "version": "9d3d2999fc6f20a8",
-   "comentario_fijado": "¿Treviño debería seguir en Burgos o pasar a Álava?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "El trozo de Castilla rodeado por el País Vasco 🇪🇸🤯 Burgos vs Álava",
-     "texto": "El Condado de Treviño pertenece a Burgos, pero está completamente rodeado por Álava. Fundado hacia 1161 por Sancho VI de Navarra, pasó a Castilla en 1200 y se quedó en Burgos con la división provincial de 1833. Hoy la mayoría de los partidos de Álava quieren integrarlo, y Burgos y la Junta de Castilla y León defienden que siga como está.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Trevi%C3%B1o_enclave\n- Wikipedia: https://en.wikipedia.org/wiki/Condado_de_Trevi%C3%B1o\n- Wikipedia: https://en.wikipedia.org/wiki/Trevi%C3%B1o_enclave_dispute\n- Foro-ciudad: https://www.foro-ciudad.com/burgos/condado-de-trevino/habitantes.html\n- Foro-ciudad: https://www.foro-ciudad.com/burgos/la-puebla-de-arganzon/habitantes.html\n- Orain: https://orain.eus/es/politica/2026/10/15/condado-trevino-la-puebla-arganzon-aprueban-solicitar-una-consulta-su-integracion-en-alava/\n- elDiario.es: https://www.eldiario.es/euskadi/alaves-abascal-lleva-campana-castilla-leon-trevino-defender-burgos-medio-protestas_1_13058586.html\n- Universidad de Burgos: https://riubu.ubu.es/bitstream/handle/10259.4/1861/0211-8998_n193_p387-392.pdf?sequence=1\n- El Demócrata: https://www.democrata.es/politica/la-junta-de-castilla-y-leon-recurrira-a-todas-las-vias-para-salvaguardar-la-integridad-territorial-ante-la-consulta-en-trevino/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #españa #treviño #burgos #álava\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Treviño",
-      "Burgos",
-      "Álava",
-      "enclaves"
-     ]
-    }
-   }
-  },
-  {
-   "id": "10_panama_colombia",
-   "fecha": "2026-11-24",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/10_panama_colombia.mp4",
-    "portada": "portadas/10_panama_colombia_portada.png"
-   },
-   "version": "21ae6cf207b46c1d",
-   "comentario_fijado": "¿Sabías que Panamá había sido parte de Colombia?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Cuando Panamá era parte de Colombia 🇵🇦🇨🇴🤯",
-     "texto": "Hasta 1903, Panamá formaba parte de Colombia. Tras el rechazo colombiano al tratado del canal, Panamá declaró su independencia el 3 de noviembre de 1903 y, quince días después, Estados Unidos obtuvo el control de la Zona del Canal, que pasó a Panamá el 31 de diciembre de 1999.\n\nFuentes:\n- Office of the Historian: https://www.history.state.gov/milestones/1899-1913/panama-canal\n- Wikipedia: https://www.wikiwand.com/en/articles/Independence_of_Panama\n- Britannica, Hay–Bunau-Varilla Treaty: https://britannica.com/event/Hay-Bunau-Varilla-Treaty\n- Britannica, Timeline of the Panama Canal: https://www.britannica.com/story/timeline-and-map-of-the-panama-canal\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #panamá #colombia #canaldepanamá\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Panamá",
-      "Colombia",
-      "Canal de Panamá",
-      "curiosidades"
-     ]
-    }
-   }
-  },
-  {
-   "id": "11_kaliningrado",
-   "fecha": "2026-11-25",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/11_kaliningrado.mp4",
-    "portada": "portadas/11_kaliningrado_portada.png"
-   },
-   "version": "865f2f67b77849a2",
-   "comentario_fijado": "¿Conocías este pedazo de Rusia en mitad de Europa?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "El trozo de Rusia que no toca Rusia 🇷🇺🤯 Kaliningrado",
-     "texto": "Kaliningrado, la antigua Königsberg fundada en 1255, fue capital de Prusia Oriental y la ciudad de Kant. En 1945 pasó a la Unión Soviética y hoy es un exclave ruso entre Polonia y Lituania, a 65 km de Bielorrusia por el corredor de Suwałki.\n\nFuentes:\n- Britannica, Kaliningrad: https://www.britannica.com/place/Kaliningrad\n- Wikipedia: https://en.wikipedia.org/wiki/Kaliningrad\n- Wikipedia: https://en.wikipedia.org/wiki/Kaliningrad_Oblast\n- Wikipedia: https://en.wikipedia.org/wiki/Suwa%C5%82ki_Gap\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #kaliningrado #rusia #europa\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Kaliningrado",
-      "Rusia",
-      "Königsberg",
-      "exclave"
-     ]
-    }
-   }
-  },
-  {
-   "id": "12_provincias_1833",
-   "fecha": "2026-11-26",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/12_provincias_1833.mp4",
-    "portada": "portadas/12_provincias_1833_portada.png"
-   },
-   "version": "554a90cff7c7065e",
-   "comentario_fijado": "¿Cambiarías alguna frontera de tu provincia?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué España tiene estas provincias 🇪🇸🤯",
-     "texto": "El 30 de noviembre de 1833, el ministro Javier de Burgos firmó el real decreto que dividió España en 49 provincias, basado en gran parte en la división de 1822. En 1927 Canarias se partió en dos y llegamos a las 50 de hoy.\n\nFuentes:\n- E. Orduña Rebollo, Fundación Democracia y Gobierno Local: https://gobiernolocal.org/publicaciones/2025/03_claves47_capitulo3.pdf\n- Wikipedia: https://en.wikipedia.org/wiki/1833_territorial_division_of_Spain\n- Universidad de La Laguna: https://riull.ull.es/xmlui/bitstream/handle/915/6567/La+Dictadura+de+Primo+de+Rivera.+Una+solucion+al+Pleito+Insular..pdf?sequence=1\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #españa #provincias #1833\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "España",
-      "provincias",
-      "Javier de Burgos",
-      "curiosidades"
-     ]
-    }
-   }
-  },
-  {
-   "id": "13_chile_alargado",
-   "fecha": "2026-11-27",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/13_chile_alargado.mp4",
-    "portada": "portadas/13_chile_alargado_portada.png"
-   },
-   "version": "5eae4937621ef448",
-   "comentario_fijado": "¿Te imaginabas que Chile fuera tan largo?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué Chile es tan alargado 🇨🇱🤯",
-     "texto": "Chile mide unos 4.270 km de norte a sur y unos 200 km de ancho medio. La cordillera de los Andes marca su frontera con Argentina desde el tratado de 1881, y la Guerra del Pacífico le dio Tarapacá y Antofagasta.\n\nFuentes:\n- Memoria Chilena: https://www.memoriachilena.gob.cl/602/w3-article-94271.html\n- Wikipedia: https://www.wikiwand.com/en/articles/Geography_of_Chile\n- Memoria Chilena, Tratado de Límites de 1881: https://www.memoriachilena.gob.cl/602/w3-article-92197.html\n- Britannica, War of the Pacific: https://www.britannica.com/event/War-of-the-Pacific\n- Wikipedia: https://en.wikipedia.org/wiki/Treaty_of_Peace_and_Friendship_(1904)\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #chile #andes #latinoamérica\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Chile",
-      "Andes",
-      "Guerra del Pacífico",
-      "curiosidades"
-     ]
-    }
-   }
-  },
-  {
-   "id": "14_frontera_canada_eeuu",
-   "fecha": "2026-11-28",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/14_frontera_canada_eeuu.mp4",
-    "portada": "portadas/14_frontera_canada_eeuu_portada.png"
-   },
-   "version": "6e690d81d0f94eb5",
-   "comentario_fijado": "¿Qué otra frontera curiosa te gustaría ver?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "La frontera más larga del mundo 🇨🇦🇺🇸🤯 Canadá vs EE. UU.",
-     "texto": "La frontera entre Canadá y Estados Unidos mide 8.891 km, según la International Boundary Commission. Gran parte sigue el paralelo 49, fijado en 1818 y 1846, y en Alaska el meridiano 141. Y esconde un rincón curioso: el Northwest Angle.\n\nFuentes:\n- International Boundary Commission, datos curiosos: https://internationalboundarycommission.org/en/the-boundary-and-you/interesting-facts.php\n- International Boundary Commission, sección del meridiano 141: https://www.internationalboundarycommission.org/en/maps-coordinates/maps/section-h.php\n- Wikipedia: https://www.wikiwand.com/en/articles/US-Canada_border\n- The Canadian Encyclopedia, Oregon Treaty: https://www.thecanadianencyclopedia.ca/en/article/oregon-treaty\n- National Archives: https://archives.gov/milestone-documents/check-for-the-purchase-of-alaska\n- Wikipedia: https://www.wikiwand.com/en/articles/Northwest_Angle\n- MNopedia: https://www.mnhs.org/mnopedia/search/index/thing/minnesota-state-boundaries\n- Star Tribune, el mapa de 1755 usado en 1783: https://www.startribune.com/historian-battles-the-legend-of-minnesota-s-northwest-angle/504269642\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #canadá #estadosunidos #fronteras\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Canadá",
-      "Estados Unidos",
-      "fronteras",
-      "récords"
-     ]
-    }
-   }
-  },
-  {
-   "id": "15_olivenza",
-   "fecha": "2026-11-29",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/15_olivenza.mp4",
-    "portada": "portadas/15_olivenza_portada.png"
-   },
-   "version": "96d78f8b98663a47",
-   "comentario_fijado": "¿Conocías la historia de Olivenza?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Olivenza, ¿española o portuguesa? 🇪🇸🇵🇹🤯 España vs Portugal",
-     "texto": "Olivenza fue portuguesa desde 1297 y pasó a España con el Tratado de Badajoz de 1801, tras la Guerra de las Naranjas. España considera que es española; Portugal no reconoce esa soberanía, aunque su Gobierno dice que el tema no está en su agenda.\n\nFuentes:\n- El Español, Guerra de las Naranjas: https://elespanol.com/historia/20231016/guerra-espana-portugal-solo-dias-resultado-enfurecio-napoleon-bonaparte/801670031_0.html\n- elDiario.es: https://www.eldiario.es/extremadura/politica/ministro-exteriores-portugues-olivenza-no-agenda_1_11668756.amp.html\n- Acta Final del Congreso de Viena: https://e-archiv.li/files/1815_06_09_Wiener_Kongress_Akte.pdf\n- Diário de Notícias: https://www.dn.pt/internacional/madrid-defende-olivenca-espanhola-e-promocao-da-sua-singularidade\n- Junta de Extremadura, Decreto 52/2009: https://doe.juntaex.es/pdfs/doe/2009/540o/09040055.pdf\n- Wikipedia: https://en.wikipedia.org/wiki/Treaty_of_Badajoz_(1801)\n- CIA World Factbook vía IndexMundi, Portugal no reconoce la soberanía española: https://www.indexmundi.com/Portugal/disputes_international.html\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #olivenza #españa #portugal\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Olivenza",
-      "España",
-      "Portugal",
-      "fronteras"
-     ]
-    }
-   }
-  },
-  {
-   "id": "16_andorra",
-   "fecha": "2026-11-30",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/16_andorra.mp4",
-    "portada": "portadas/16_andorra_portada.png"
-   },
-   "version": "efa3a5c4492c373e",
-   "comentario_fijado": "¿Sabías que el presidente de Francia también es príncipe de Andorra?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "El país con dos jefes de Estado y ninguno es de allí 🇦🇩🤯",
-     "texto": "Andorra tiene dos copríncipes desde el pareatge de 1278: el obispo de Urgell y, desde 1607, el jefe de Estado francés (hoy, el presidente de Francia). Hasta 1993 pagaba un tributo en años alternos, y la Constitución de ese año la convirtió en un coprincipado parlamentario.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Co-princes_of_Andorra\n- Wikipedia: https://en.wikipedia.org/wiki/Andorra\n- Wikipedia: https://en.wikipedia.org/wiki/History_of_Andorra\n- Consell General d'Andorra: https://www.consellgeneral.ad/fitxers/documents/consell-en-la-historia/5-els-senyors-dandorra\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #andorra #pirineos #curiosidades\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Andorra",
-      "copríncipes",
-      "curiosidades"
-     ]
-    }
-   }
-  },
-  {
-   "id": "17_gran_colombia",
-   "fecha": "2026-12-01",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/17_gran_colombia.mp4",
-    "portada": "portadas/17_gran_colombia_portada.png"
-   },
-   "version": "6fbe9d2c11be12fa",
-   "comentario_fijado": "¿Te imaginas este país unido hoy?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Cuando Colombia, Venezuela y Ecuador eran un solo país 🇨🇴🇻🇪🇪🇨🤯",
-     "texto": "La República de Colombia, hoy llamada Gran Colombia, se proclamó en Angostura en 1819 y se organizó en Cúcuta en 1821, con capital en Bogotá. En 1830 Venezuela y Ecuador se separaron, y el núcleo central pasó a llamarse República de la Nueva Granada.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Gran_Colombia\n- Britannica: https://www.britannica.com/place/Gran-Colombia\n- Encyclopedia.com: https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/gran-colombia\n- Wikipedia: https://en.wikipedia.org/wiki/Dissolution_of_Gran_Colombia\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #grancolombia #colombia #venezuela #ecuador\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Gran Colombia",
-      "Colombia",
-      "Venezuela",
-      "Ecuador"
-     ]
-    }
-   }
-  },
-  {
-   "id": "18_diomedes",
-   "fecha": "2026-12-02",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/18_diomedes.mp4",
-    "portada": "portadas/18_diomedes_portada.png"
-   },
-   "version": "8576dc11409b4ba0",
-   "comentario_fijado": "¿Te gustaría ver el mañana desde tu ventana?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Dos islas a 4 km y casi un día de diferencia 🇷🇺🇺🇸🤯",
-     "texto": "La Gran Diómedes (Rusia) y la Pequeña Diómedes (EE. UU.) están a unos 3,8 km, separadas por la frontera y la línea internacional de cambio de fecha: la Grande va 21 horas por delante (20 en verano). La frontera se trazó entre ellas con la compra de Alaska en 1867.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Diomede_Islands\n- Wikipedia: https://en.wikipedia.org/wiki/Big_Diomede_Island\n- NASA Earth Observatory: https://science.nasa.gov/earth/earth-observatory/yesterday-and-tomorrow-islands-91638/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #mapas #rusia #alaska #estrechodebering #curiosidades\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "mapas",
-      "Rusia",
-      "Estados Unidos",
-      "Diómedes",
-      "cambio de fecha",
-      "curiosidades"
-     ]
-    }
-   }
-  },
-  {
-   "id": "19_ceuta_portuguesa",
-   "fecha": "2026-12-03",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/19_ceuta_portuguesa.mp4",
-    "portada": "portadas/19_ceuta_portuguesa_portada.png"
-   },
-   "version": "b5ea705ab0c4d177",
-   "comentario_fijado": "¿Sabías que Ceuta había sido portuguesa?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "La ciudad española que fue portuguesa más de 200 años 🇪🇸🇵🇹🤯",
-     "texto": "Portugal conquistó Ceuta en 1415. Tras la unión de coronas de 1580 y la rebelión portuguesa de 1640, Ceuta no reconoció a Juan IV; su paso a Castilla se oficializó en 1656 y Portugal lo aceptó en el Tratado de Lisboa de 1668. Hoy es una ciudad autónoma española, que Marruecos reclama.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Conquest_of_Ceuta\n- Diário de Notícias: https://www.dn.pt/internacional/ceuta-foi-a-nica-cidade-do-imprio-portugus-que-no-reconheceu-joo-iv-como-rei-em-1640\n- El Faro de Ceuta: https://elfarodeceuta.es/ceuta-renuncio-portugal-hacerse-espanola/amp/\n- El Debate: https://www.eldebate.com/historia/20260802/ceuta-melilla-no-son-colonias-asi-pasaron-espanolas-siglos-antes-existiera-marruecos_445972.html\n- Canal 26: https://www.canal26.com/historia/2026/07/31/ceuta-la-ciudad-espanola-en-africa-que-marruecos-reclama-y-que-nacio-entre-conquistas-tratados-y-fronteras-calientes/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #ceuta #españa #portugal\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Ceuta",
-      "España",
-      "Portugal",
-      "curiosidades"
-     ]
-    }
-   }
-  },
-  {
-   "id": "20_acre",
-   "fecha": "2026-12-04",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/20_acre.mp4",
-    "portada": "portadas/20_acre_portada.png"
-   },
-   "version": "929e4127dd8b9ca3",
-   "comentario_fijado": "¿Sabías que Acre había sido boliviano?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "El estado de Brasil que fue boliviano 🇧🇷🇧🇴🤯 Brasil vs Bolivia",
-     "texto": "Acre era boliviano hasta la Guerra del Acre (1899-1903), en plena fiebre del caucho. Con el Tratado de Petrópolis, el 17 de noviembre de 1903, Bolivia lo cedió a Brasil a cambio de tierras en Mato Grosso, 2 millones de libras y el ferrocarril Madeira-Mamoré, terminado en 1912.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Acre_War\n- Wikipedia: https://en.wikipedia.org/wiki/Treaty_of_Petr%C3%B3polis\n- Infopédia: https://www.infopedia.pt/$tratado-de-petropolis?intlink=true\n- ONU: https://treaties.un.org/doc/Publication/UNTS/Volume%20888/volume-888-II-698-Other.pdf\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #brasil #bolivia #acre\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Acre",
-      "Brasil",
-      "Bolivia",
-      "curiosidades"
-     ]
-    }
-   }
-  },
-  {
-   "id": "21_bir_tawil",
-   "fecha": "2026-12-05",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/21_bir_tawil.mp4",
-    "portada": "portadas/21_bir_tawil_portada.png"
-   },
-   "version": "9c61f8dd6516ed03",
-   "comentario_fijado": "¿Te quedarías con Bir Tawil?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "La tierra que ningún país quiere 🇪🇬🇸🇩🤯 Egipto vs Sudán",
-     "texto": "Bir Tawil (2.060 km²) queda entre la frontera de 1899 (paralelo 22) y la línea administrativa británica de 1902. Egipto defiende la primera y Sudán la segunda: los dos reclaman el triángulo de Halaib, unas diez veces más grande y hoy administrado por Egipto, y ninguno reclama Bir Tawil.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Bir_Tawil\n- Wikipedia: https://en.wikipedia.org/wiki/Halaib_Triangle\n- Wikipedia: https://en.wikipedia.org/wiki/Egypt%E2%80%93Sudan_border\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #mapas #birtawil #egipto #sudan #fronteras\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "mapas",
-      "Bir Tawil",
-      "Egipto",
-      "Sudán",
-      "fronteras",
-      "curiosidades"
-     ]
-    }
-   }
-  },
-  {
-   "id": "22_rincon_ademuz",
-   "fecha": "2026-12-06",
-   "hora": "17:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/22_rincon_ademuz.mp4",
-    "portada": "portadas/22_rincon_ademuz_portada.png"
-   },
-   "version": "05724e7ea649740f",
-   "comentario_fijado": "¿Conocías este rincón valenciano?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "El trozo de Valencia que no toca Valencia 🇪🇸🤯",
-     "texto": "El Rincón de Ademuz es un enclave de la provincia de Valencia entre Cuenca y Teruel, con siete municipios y el río Turia. Conquistado en 1210, quedó en el Reino de Valencia, aislado cuando Arcos de las Salinas pasó a Aragón, y la división de 1833 lo mantuvo en Valencia. Allí está el Calderón, techo de la Comunidad Valenciana.\n\nFuentes:\n- Wikipedia: https://en.wikipedia.org/wiki/Rinc%C3%B3n_de_Ademuz\n- EcuRed: https://www.ecured.cu/Rinc%C3%B3n_de_Ademuz\n- El Debate: https://www.eldebate.com/espana/comunidad-valenciana/valencia/20231103/hay-comarca-valenciana-dentro-cuenca-teruel_150622.html\n- Diputación de Valencia: https://turisme.dival.es/wp-content/uploads/2021/12/Ademuz_Connecta.pdf\n- Escapada Rural: https://www.escapadarural.com/blog/enclaves-de-espana-territorios-que-no-estan-donde-toca/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #valencia #ademuz #enclaves\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Rincón de Ademuz",
-      "Valencia",
-      "enclaves",
-      "curiosidades"
-     ]
-    }
-   }
-  },
-  {
-   "id": "24_gibraltar",
-   "fecha": "2026-12-08",
-   "hora": "16:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/24_gibraltar.mp4",
-    "portada": "portadas/24_gibraltar_portada.png"
-   },
-   "version": "fca24c6b8543f14b",
-   "comentario_fijado": "¿Has estado en Gibraltar: sí o no?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué Gibraltar es británico 🇪🇸🇬🇧🤯 España vs Reino Unido",
-     "texto": "Una flota angloholandesa tomó Gibraltar en 1704, en la Guerra de Sucesión, y el Tratado de Utrecht (1713) cedió a Gran Bretaña la ciudad, el castillo y el puerto. España reclama la soberanía y sostiene que el istmo, donde está el aeropuerto, nunca se cedió; Reino Unido dice que nada cambiará sin el consentimiento de los gibraltareños, que en 1967 y 2002 rechazaron casi por unanimidad la soberanía española o compartida.\n\nFuentes:\n- Ministerio de Asuntos Exteriores de España, Gibraltar: https://exteriores.gob.es/es/PoliticaExterior/Paginas/Gibraltar.aspx\n- Gobierno de Reino Unido, declaración ministerial conjunta sobre Gibraltar (2021): https://www.gov.uk/government/news/joint-ministerial-statement-on-a-treaty-between-the-uk-and-eu-in-respect-of-gibraltar\n- Gobierno de Gibraltar, Political development: https://www.gibraltar.gov.gi/new/political-development\n- Wikipedia, Capture of Gibraltar (1704): https://en.wikipedia.org/wiki/Capture_of_Gibraltar\n- Wikipedia, 2002 Gibraltar sovereignty referendum: https://en.wikipedia.org/wiki/2002_Gibraltar_sovereignty_referendum\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #gibraltar #españa #reinounido\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Gibraltar",
-      "España",
-      "Reino Unido",
-      "Tratado de Utrecht"
-     ]
-    }
-   }
-  },
-  {
-   "id": "25_beagle",
-   "fecha": "2026-12-09",
-   "hora": "16:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/25_beagle.mp4",
-    "portada": "portadas/25_beagle_portada.png"
-   },
-   "version": "03ba0695e9cc39ab",
-   "comentario_fijado": "¿Conocías el conflicto del Beagle: sí o no?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué Argentina y Chile casi van a la guerra 🇦🇷🇨🇱🤯 Islas del Beagle",
-     "texto": "En 1977 un arbitraje dio a Chile las islas Picton, Lennox y Nueva, y Argentina lo declaró nulo. El 22 de diciembre de 1978 la flota argentina dio la vuelta y Juan Pablo II anunció un mediador. En 1984 llegó el Tratado de Paz y Amistad, firmado en el Vaticano, tras una consulta en la que casi el 83 % de los votantes argentinos dijo sí.\n\nFuentes:\n- Wikipedia, 1977 Beagle Channel arbitration: https://en.wikipedia.org/wiki/1977_Beagle_Channel_arbitration\n- Memoria Chilena, Conflicto del Beagle: https://www.memoriachilena.gob.cl/602/w3-article-92401.html\n- Vatican.va, carta de Benedicto XVI por los 25 años del tratado (2008): https://www.vatican.va/content/benedict-xvi/en/letters/2008/documents/hf_ben-xvi_let_20081129_argentina.html\n- ONU, Tratado de Paz y Amistad entre Argentina y Chile (UNTS vol. 1399): https://treaties.un.org/doc/Publication/UNTS/Volume%201399/volume-1399-I-23392-Other.pdf\n- BioBioChile, A 40 años del conflicto del Beagle (2018): https://www.biobiochile.cl/noticias/nacional/chile/2018/12/21/a-40-anos-del-conflicto-del-beagle-el-dia-que-chile-estuvo-a-minutos-de-una-guerra-con-argentina.shtml\n- Wikipedia, 1984 Argentine Beagle conflict dispute resolution referendum: https://en.wikipedia.org/wiki/1984_Argentine_Beagle_conflict_dispute_resolution_referendum\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #argentina #chile #beagle\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Argentina",
-      "Chile",
-      "canal Beagle",
-      "Juan Pablo II"
-     ]
-    }
-   }
-  },
-  {
-   "id": "27_tiwintza",
-   "fecha": "2026-12-11",
-   "hora": "16:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/27_tiwintza.mp4",
-    "portada": "portadas/27_tiwintza_portada.png"
-   },
-   "version": "c01c35b5c6c10251",
-   "comentario_fijado": "¿Habías oído hablar de Tiwintza: sí o no?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué Ecuador tiene un trozo dentro de Perú 🇪🇨🇵🇪🤯 Tiwintza",
-     "texto": "Perú y Ecuador fueron a la guerra en 1941; el Protocolo de Río (1942) trazó la frontera, pero quedaron 78 km sin marcar en la cordillera del Cóndor. Tras la guerra del Cenepa (1995), el Acta de Brasilia (1998) cerró la disputa: Ecuador aceptó la frontera y recibió en Tiwintza un kilómetro cuadrado en propiedad privada, sin soberanía.\n\nFuentes:\n- Congreso de la República del Perú, Relaciones Perú-Ecuador: https://www.congreso.gob.pe/Docs/DGP/DIDP/files/nir_7_relaciones_peru-ecuador.pdf\n- El Comercio (Ecuador), De Río de Janeiro a Brasilia, el camino a la paz: https://www.elcomercio.com/tendencias/rio-janeiro-brasilia-camino-paz\n- FUHEM, Ecuador-Perú: acuerdos para una paz definitiva: https://www.fuhem.es/papeles_articulo/ecuador-peru-acuerdos-para-una-paz-definitiva\n- Wikipedia, Rio Protocol: https://en.wikipedia.org/wiki/Rio_Protocol\n- Wikipedia, Cenepa War: https://en.wikipedia.org/wiki/Cenepa_War\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #perú #ecuador #fronteras\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Perú",
-      "Ecuador",
-      "Tiwintza",
-      "fronteras"
-     ]
-    }
-   }
-  },
-  {
-   "id": "26_madrid_capital",
-   "fecha": "2026-12-10",
-   "hora": "16:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/26_madrid_capital.mp4",
-    "portada": "portadas/26_madrid_capital_portada.png"
-   },
-   "version": "bc28ca925eec914f",
-   "comentario_fijado": "¿Mejor capital: Madrid o Valladolid?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué Madrid es la capital de España 🇪🇸🤯",
-     "texto": "En 1561 Felipe II trasladó la corte de Toledo a Madrid, una villa de entre 15.000 y 20.000 habitantes. Se habla de su posición central, del agua de la sierra y de alejarse del poder de Toledo, pero no hubo decreto. Entre 1601 y 1606 la corte estuvo en Valladolid, con Felipe III.\n\nFuentes:\n- IFEMA, ¿Por qué Madrid es la capital de España?: https://www.ifema.es/visita-madrid/historia/por-que-madrid-capital-espana\n- Ayuntamiento de Madrid, guía «Madrid de los Austrias»: https://sede.madrid.es/UnidadesDescentralizadas/EducacionyJuventud/ActividadesEducativasComplementarias/MadridUnLibroAbierto/BibliotecaDigital/ficheros/H14MadridDeLosAustrias.pdf\n- Ayuntamiento de Madrid, Ley de Capitalidad: https://agenciatributaria.madrid.es/UnidadWeb/UGNormativas/NormativaNoMunicipal/LEY_DE_CAPITALIDAD.pdf\n- Universidad de Valladolid (IUU), Valladolid, Royal Sites: https://iuu.uva.es/publications/dossier-ciudades/valladolid-royal-sites/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #madrid #españa #curiosidades\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Madrid",
-      "Felipe II",
-      "Valladolid",
-      "capital de España"
-     ]
-    }
-   }
-  },
-  {
-   "id": "23_mexico_mitad",
-   "fecha": "2026-12-07",
-   "hora": "16:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/23_mexico_mitad.mp4",
-    "portada": "portadas/23_mexico_mitad_portada.png"
-   },
-   "version": "7c0754d77653e255",
-   "comentario_fijado": "¿Qué te sorprende más: California o Utah?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué México perdió la mitad de su territorio 🇲🇽🇺🇸🤯",
-     "texto": "En 1848, el Tratado de Guadalupe Hidalgo puso fin a la guerra entre México y Estados Unidos. Según el Archivo Nacional de EE. UU., México cedió el 55 % de su territorio: hoy son California, Nevada, Utah, Nuevo México, casi toda Arizona y gran parte de Colorado. A cambio recibió 15 millones de dólares.\n\nFuentes:\n- Archivo Nacional de EE. UU. (National Archives), Treaty of Guadalupe Hidalgo: https://www.archives.gov/milestone-documents/treaty-of-guadalupe-hidalgo\n- Office of the Historian (Departamento de Estado de EE. UU.), Texas Annexation: https://history.state.gov/milestones/1830-1860/texas-annexation\n- National Park Service, texto del Tratado de Guadalupe Hidalgo (art. XII): https://www.nps.gov/cham/learn/historyculture/guadalupehidalgo.htm\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #méxico #estadosunidos #curiosidades\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "México",
-      "Estados Unidos",
-      "Guadalupe Hidalgo",
-      "curiosidades"
-     ]
-    }
-   }
-  },
-  {
-   "id": "28_chiapas_mexico",
-   "fecha": "2026-12-14",
-   "hora": "16:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/28_chiapas_mexico.mp4",
-    "portada": "portadas/28_chiapas_mexico_portada.png"
-   },
-   "version": "58a7a0305f99dd03",
-   "comentario_fijado": "¿Qué te sorprendió más: la votación o el Soconusco?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué Chiapas es de México y no de Guatemala 🇲🇽🇬🇹🤯",
-     "texto": "Durante la Colonia, Chiapas dependía de Guatemala. En 1824 se votó contando habitantes: 96.829 por México y 60.400 por Centroamérica. El Soconusco se unió a Centroamérica, México lo ocupó en 1842 y en el tratado de límites de 1882 Guatemala renunció «para siempre» a Chiapas y al Soconusco.\n\nFuentes:\n- INEHRM (Gobierno de México), «Ni de aquí ni de allá»: anexión de Chiapas 1821-1824: https://inehrm.gob.mx/work/recursos/ExpedientesDigitales/DOCS_085/nideaqui_nidealla_anexion_separacion_de_chiapas_al_naciente_estado_mexicano_1821_1824.pdf\n- Revista de la Universidad de México (UNAM), La federación de Chiapas a México: https://mia.revistadelauniversidad.mx/downloads/fed5d603-b863-4774-ac73-a8d5f888cda6/rum-DIC.1980-art%c3%adculos-la-federacion-de-chiapas-a-mexico.pdf\n- Pueblos y Fronteras (UNAM), el Soconusco de 1824 a 1842: https://www.pueblosyfronteras.unam.mx/index.php/index.php/pyf/article/download/500/991\n- ONU, Tratado de límites México-Guatemala de 1882: https://un.org/depts/los/LEGISLATIONANDTREATIES/PDFFILES/TREATIES/MEX-GTM1882DB.PDF\n- Office of the Historian (EE. UU.), FRUS 1875, doc. 114: https://history.state.gov/historicaldocuments/frus1875v01/d114\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #méxico #guatemala #chiapas\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "México",
-      "Guatemala",
-      "Chiapas",
-      "Soconusco"
-     ]
-    }
-   }
-  },
-  {
-   "id": "29_petilla_aragon",
-   "fecha": "2026-12-15",
-   "hora": "16:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/29_petilla_aragon.mp4",
-    "portada": "portadas/29_petilla_aragon_portada.png"
-   },
-   "version": "d6271decf4169242",
-   "comentario_fijado": "¿Petilla, mejor en Navarra o en Aragón?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué un pueblo de Navarra está rodeado por Aragón 🇪🇸🤯 Petilla",
-     "texto": "Petilla de Aragón es un municipio de Navarra rodeado por la provincia de Zaragoza. En 1209 el rey Pedro II de Aragón pidió un préstamo a Sancho VII de Navarra y dejó varios castillos como garantía, entre ellos el de Petilla; como nunca devolvió el préstamo entero, Navarra se quedó con él. Allí nació Santiago Ramón y Cajal.\n\nFuentes:\n- Ayuntamiento de Petilla de Aragón, Conócenos: https://www.petilladearagon.org/conocenos/\n- Gran Enciclopedia de Navarra, Petilla de Aragón: http://www.enciclopedianavarra.com/?page_id=16673\n- Begoña Pro Uriarte, revista Historia (Dialnet): https://dialnet.unirioja.es/descarga/articulo/8276685.pdf\n- Trendencias, el pueblo navarro dentro de otra comunidad: https://www.trendencias.com/viajes/pueblo-encanto-navarra-que-esta-dentro-otra-comunidad-autonoma-culpa-deuda-medieval\n- Aragón Digital, el pueblo de Zaragoza que pertenece a Navarra: https://www.aragondigital.es/articulo/sociedad/zaragoza-es-aragon-pueblo-28-habitantes-que-pertenece-navarra/20250423103042918654.html\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #navarra #aragón #españa\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Navarra",
-      "Aragón",
-      "Petilla de Aragón",
-      "enclaves"
-     ]
-    }
-   }
-  },
-  {
-   "id": "30_tacna_arica",
-   "fecha": "2026-12-16",
-   "hora": "16:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/30_tacna_arica.mp4",
-    "portada": "portadas/30_tacna_arica_portada.png"
-   },
-   "version": "969abb39b455e76c",
-   "comentario_fijado": "¿Conocías el muelle peruano de Arica: sí o no?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué Arica es chilena y Tacna peruana 🇨🇱🇵🇪🤯 Chile vs Perú",
-     "texto": "El Tratado de Ancón (1883) dejó Tacna y Arica en manos de Chile durante diez años, tras los cuales un plebiscito decidiría su dueño. Ese plebiscito nunca se celebró por falta de acuerdo, y el Tratado de Lima de 1929 las repartió: Tacna para Perú y Arica para Chile, que además debía construir en Arica un muelle al servicio de Perú.\n\nFuentes:\n- Office of the Historian (EE. UU.), laudo arbitral de 1925 con el art. 3 del Tratado de Ancón: https://history.state.gov/historicaldocuments/frus1925v01/d204\n- Memoria Chilena, Tacna y Arica: https://www.memoriachilena.gob.cl/602/w3-article-96351.html\n- Texto del Tratado de Lima de 1929 (Equipo Nizkor): https://derechos.org/nizkor/peru/doc/tratadolima.html\n- SUNAT, informe 061-2025 sobre el malecón de Arica: https://www.sunat.gob.pe/legislacion/oficiosAd/2025/2025-INF-061-340000.pdf\n- Energiminas, ampliación del muelle peruano en Arica (abril de 2026): https://energiminas.com/2026/04/21/impulsan-ampliacion-de-almacenaje-del-muelle-peruano-en-arica/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #perú #chile #tacna\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Perú",
-      "Chile",
-      "Tacna",
-      "Arica"
-     ]
-    }
-   }
-  },
-  {
-   "id": "31_guinea_espanol",
-   "fecha": "2026-12-17",
-   "hora": "16:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/31_guinea_espanol.mp4",
-    "portada": "portadas/31_guinea_espanol_portada.png"
-   },
-   "version": "991034f1b8f31bde",
-   "comentario_fijado": "¿Sabías que en Guinea Ecuatorial se habla español: sí o no?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué en Guinea Ecuatorial se habla español 🇬🇶🇪🇸🤯",
-     "texto": "Guinea Ecuatorial es el único país africano independiente con el español como lengua oficial. En 1777-1778, los tratados de San Ildefonso y El Pardo entre España y Portugal incluyeron la cesión de Fernando Poo (Bioko) y Annobón a España, dentro de un reparto que también tocó Sudamérica: España devolvió la isla de Santa Catarina y se quedó con Colonia del Sacramento. Fue colonia española hasta 1968.\n\nFuentes:\n- Instituto Cervantes, El español en el mundo, Anuario 2024: https://cvc.cervantes.es/LENGUA/anuario/anuario_24/el_espanol_en_el_mundo_anuario_instituto_cervantes_2024.pdf\n- Ministerio de Asuntos Exteriores de España, ficha país de Guinea Ecuatorial: https://www.exteriores.gob.es/documents/fichaspais/guineaecuatorial_ficha%20pais.pdf\n- Juan B. Vilar (Universidad de Murcia), España en Guinea Ecuatorial: https://digitum.um.es/digitum/bitstream/10201/22006/1/03%20Espana%20en%20Guinea%20Ecuatorial.pdf\n- Wikipedia, Treaty of El Pardo (1778): https://en.wikipedia.org/wiki/Treaty_of_El_Pardo_(1778)\n- Wikipedia, First Treaty of San Ildefonso: https://en.wikipedia.org/wiki/First_Treaty_of_San_Ildefonso\n- Wikipedia, Equatorial Guinea: https://en.wikipedia.org/wiki/Equatorial_Guinea\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #guineaecuatorial #español #áfrica\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Guinea Ecuatorial",
-      "español",
-      "Portugal",
-      "Tratado de El Pardo"
-     ]
-    }
-   }
-  },
-  {
-   "id": "32_san_andres",
-   "fecha": "2026-12-18",
-   "hora": "16:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/32_san_andres.mp4",
-    "portada": "portadas/32_san_andres_portada.png"
-   },
-   "version": "fed24a45b6492ce2",
-   "comentario_fijado": "¿Has estado en San Andrés: sí o no?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué San Andrés es de Colombia 🇨🇴🇳🇮🤯 Colombia vs Nicaragua",
-     "texto": "Según la Corte Internacional de Justicia, San Andrés está a unas 105 millas náuticas de Nicaragua y a unas 380 de Colombia. El tratado de 1928 reconoció las islas como colombianas; Nicaragua lo declaró nulo en 1980, pero la Corte lo consideró válido en 2007. En 2012 la Corte dio a Nicaragua una amplia zona marítima, y Colombia rechazó esa parte del fallo.\n\nFuentes:\n- Corte Internacional de Justicia, sentencia de 2012 (Nicaragua c. Colombia): https://api.icj-cij.org/sites/default/files/case-related/124/124-20121119-JUD-01-00-EN.pdf\n- Corte Internacional de Justicia, excepciones preliminares (2007): https://icj-cij.org/node/101775\n- Corte Internacional de Justicia, resumen de la sentencia de 2012: https://icj-cij.org/node/103952\n- Wikipedia, Esguerra-Bárcenas Treaty: https://en.wikipedia.org/wiki/Esguerra-B%C3%A1rcenas_Treaty\n- Vanguardia, «Colombia rechazó el fallo de La Haya» (20/11/2012): https://www.vanguardia.com/mundo/2012/11/20/colombia-rechazo-el-fallo-de-la-haya/\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #colombia #nicaragua #sanandrés\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Colombia",
-      "Nicaragua",
-      "San Andrés",
-      "La Haya"
-     ]
-    }
-   }
-  },
-  {
-   "id": "33_clipperton",
-   "fecha": "2026-12-21",
-   "hora": "16:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/33_clipperton.mp4",
-    "portada": "portadas/33_clipperton_portada.png"
-   },
-   "version": "f090d9da435c9c48",
-   "comentario_fijado": "¿Debería ser de México o de Francia?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué una isla frente a México es francesa 🇲🇽🇫🇷🤯 Clipperton",
-     "texto": "Clipperton es un atolón deshabitado a más de 1.000 km de la costa de México, y es de Francia. Francia la declaró suya en 1858 y México desembarcó soldados en 1897; el rey de Italia, como árbitro, dio la razón a Francia en 1931 porque en 1858 la isla no era de nadie. México la quitó de su Constitución en 1934.\n\nFuentes:\n- Wikipedia, Clipperton Island: https://en.wikipedia.org/wiki/Clipperton_Island\n- Laudo arbitral de 1931 (ZaöRV, 1933): https://www2.zaoerv.de/03_1933/3_1933_2_b_1_5_1.pdf\n- SCJN, reformas del artículo 42 de la Constitución: https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2017-03/CPEUM-042.pdf\n- México Desconocido, Clipperton: https://www.mexicodesconocido.com.mx/clipperton.html\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #méxico #francia #clipperton\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "México",
-      "Francia",
-      "Clipperton",
-      "isla de la Pasión"
-     ]
-    }
-   }
-  },
-  {
-   "id": "34_menorca_britanica",
-   "fecha": "2026-12-22",
-   "hora": "16:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/34_menorca_britanica.mp4",
-    "portada": "portadas/34_menorca_britanica_portada.png"
-   },
-   "version": "c40071f6434c0ebf",
-   "comentario_fijado": "¿Con cuál te quedas: Menorca o Mallorca?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué Menorca fue británica 🇪🇸🇬🇧🤯 España vs Reino Unido",
-     "texto": "Entre 1708 y 1802 Menorca cambió de bandera seis veces: británica, francesa, británica, española, británica y, con el Tratado de Amiens, española para siempre. En Utrecht se cedió a Gran Bretaña igual que Gibraltar. De aquellos años quedan la capital en Maó, la ginebra y palabras como «boínder».\n\nFuentes:\n- Wikipedia, Capture of Minorca (1708): https://en.wikipedia.org/wiki/Capture_of_Minorca_(1708)\n- Tratado de París de 1763 (Avalon Project, Yale): https://avalon.law.yale.edu/18th_century/paris763.asp\n- Wikipedia, Invasion of Minorca (1781): https://en.wikipedia.org/wiki/Invasion_of_Minorca_(1781)\n- Wikipedia, Treaty of Amiens: https://en.wikipedia.org/wiki/Treaty_of_Amiens\n- Gran Enciclopèdia Catalana, Ciutadella: https://www.enciclopedia.cat/gran-enciclopedia-catalana/ciutadella-1\n- Ministerio de Agricultura, Gin de Mahón: https://www.mapa.gob.es/images/es/gin_de_mahon_2018_04_09_tcm30-635416.pdf\n- Wikipedia, Menorcan: https://en.wikipedia.org/wiki/Menorcan\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #menorca #españa #baleares\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Menorca",
-      "España",
-      "Reino Unido",
-      "Tratado de Utrecht"
-     ]
-    }
-   }
-  },
-  {
-   "id": "35_leticia_trapecio",
-   "fecha": "2026-12-23",
-   "hora": "16:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/35_leticia_trapecio.mp4",
-    "portada": "portadas/35_leticia_trapecio_portada.png"
-   },
-   "version": "27099787019e5585",
-   "comentario_fijado": "¿Has estado en Leticia: sí o no?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué Leticia es colombiana 🇨🇴🇵🇪🤯 Colombia vs Perú",
-     "texto": "El Tratado Salomón-Lozano (1922) dio a Colombia el trapecio amazónico, con Leticia, y otras tierras a Perú. En 1932 un grupo de civiles y militares peruanos tomó Leticia y estalló la guerra; la Sociedad de Naciones administró el pueblo un año y en 1934 los dos países confirmaron el tratado en Río de Janeiro.\n\nFuentes:\n- Tratado de 1922 (Sociedad Geográfica de Colombia): https://sogeocol.edu.co/documentos/trat_col_peru.pdf\n- Universidad del Rosario, El conflicto de Leticia: https://urosario.edu.co/revista-nova-et-vetera/cultura/el-conflicto-de-leticia-un-capitulo-desconocido\n- Office of the Historian (EE. UU.), FRUS 1934: https://history.state.gov/historicaldocuments/frus1934v04/d464\n- Ley 17 de 1935, Protocolo de Río de Janeiro: https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201935/Ley%2017%20de%201935.pdf\n- IEPRI-Universidad Nacional, boletín sobre el río Amazonas: https://iepri.unal.edu.co/fileadmin/user_upload/iepri_content/Boletines_de_prensa/2025/0062_BOLETIN_Rio_Amazonas.pdf\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #colombia #perú #amazonas\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Colombia",
-      "Perú",
-      "Leticia",
-      "trapecio amazónico"
-     ]
-    }
-   }
-  },
-  {
-   "id": "36_filipinas_nombre",
-   "fecha": "2026-12-24",
-   "hora": "16:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/36_filipinas_nombre.mp4",
-    "portada": "portadas/36_filipinas_nombre_portada.png"
-   },
-   "version": "05296b588685b7ab",
-   "comentario_fijado": "¿Sabías de dónde venía el nombre: sí o no?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué Filipinas se llama así 🇵🇭🇪🇸🤯 Felipe II",
-     "texto": "En 1543 la expedición de Ruy López de Villalobos llamó «Felipinas» a Leyte y Sámar en honor del príncipe Felipe, que aún no era rey. El nombre pasó a todo el archipiélago, gobernado desde México de 1565 a 1821 y unido a Acapulco por el galeón de Manila. En 1898 España se las vendió a EE. UU. por 20 millones de dólares, pero el nombre se quedó.\n\nFuentes:\n- Wikipedia, Names of the Philippines: https://en.wikipedia.org/wiki/Names_of_the_Philippines\n- NAMRIA (Gobierno de Filipinas), 7.641 islas: https://namria.gov.ph/articles/PrintLoad.php?id=1032\n- Wikipedia, History of the Philippines (1565–1898): https://en.wikipedia.org/wiki/History_of_the_Philippines_(1565%E2%80%931898)\n- The Met, The Manila Galleon Trade (1565–1815): https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815\n- Office of the Historian (EE. UU.), Spanish-American War: https://history.state.gov/milestones/1866-1898/spanish-american-war\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #filipinas #españa #méxico\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Filipinas",
-      "España",
-      "Felipe II",
-      "galeón de Manila"
-     ]
-    }
-   }
-  },
-  {
-   "id": "37_martin_garcia",
-   "fecha": "2026-12-25",
-   "hora": "16:00",
-   "zona": "Europe/Madrid",
-   "estado_inicial": "pendiente_revision_humana",
-   "archivos": {
-    "con_musica": "videos/37_martin_garcia.mp4",
-    "portada": "portadas/37_martin_garcia_portada.png"
-   },
-   "version": "7d6927bf906eff9d",
-   "comentario_fijado": "¿Sabías que existía esta frontera: sí o no?",
-   "plataformas": {
-    "youtube": {
-     "titulo": "Por qué Martín García es argentina 🇦🇷🇺🇾🤯 Argentina vs Uruguay",
-     "texto": "Martín García es argentina, pero está a unos 3,5 km de la costa uruguaya y rodeada de aguas de Uruguay. El Tratado del Río de la Plata (1973) la dejó bajo jurisdicción argentina como reserva natural. La isla uruguaya Timoteo Domínguez, de arena, se unió a ella, y según el gobierno uruguayo allí está la única frontera terrestre entre los dos países.\n\nFuentes:\n- Tratado del Río de la Plata (Argentina.gob.ar, Ley 20.645): https://www.argentina.gob.ar/normativa/nacional/67189/texto\n- Presidencia de Uruguay, demarcación Timoteo Domínguez–Martín García: https://www.gub.uy/presidencia/comunicacion/noticias/demarcacion-entre-timoteo-dominguez-martin-garcia-potenciara-desarrollo\n- Diario Uno, la isla rodeada de aguas de Uruguay: https://www.diariouno.com.ar/sociedad/la-isla-que-esta-rodeada-aguas-uruguay-pero-pertenece-argentina-n1596535\n- Wikipedia, Martín García Island: https://en.wikipedia.org/wiki/Mart%C3%ADn_Garc%C3%ADa_Island\n- Wikipedia, Timoteo Domínguez Island: https://en.wikipedia.org/wiki/Timoteo_Dom%C3%ADnguez_Island\n\nMapas: Natural Earth (dominio público) · Imágenes de satélite: NASA Earth Observatory (Blue Marble) y Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)\n\n#geografía #historia #mapas #argentina #uruguay #fronteras\n\nVoz sintética generada con IA · Datos con fuente en cada vídeo.",
-     "tags": [
-      "geografía",
-      "historia",
-      "mapas",
-      "Argentina",
-      "Uruguay",
-      "Martín García",
-      "Río de la Plata"
-     ]
-    }
-   }
-  }
- ]
+  ]
 }
